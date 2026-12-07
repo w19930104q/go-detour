@@ -1,0 +1,7 @@
+scale,L,arm,cs,error_mode,requested_error,error_cell_value,error_world,radius_cells,grid_budget,ok,error,elapsed_ms,grid_cells,walkable_cells,regions,contours,raw_points,simple_points,poly_verts,polys,max_poly_verts,original_area,discrete_area_ratio,final_area_ratio,components,start_covered,goal_covered,route_connected,discrete_min_margin,discrete_min_dist,discrete_outside,discrete_violations,final_min_margin,final_min_dist,final_outside,final_violations,final_max_deviation,final_area,discrete_area
+0.5,10,3,0.25,cells,0.2,0.2,0.05,4,1,true,,29.083,1600,126,2,1,120,14,14,6,4,51.000,0.1544,0.1544,1,true,true,true,0.1514,0.9014,0,0,0.1514,0.9014,0,0,0.0000,7.88,7.88
+0.5,10,3,0.25,cells,1.3,1.3,0.325,4,1,true,,15.532,1600,126,2,1,120,7,7,3,4,51.000,0.1544,0.1520,1,true,true,true,0.1514,0.9014,0,0,0.3107,1.0607,0,0,0.1768,7.75,7.88
+1,20,6,0.25,cells,0.2,0.2,0.05,4,1,true,,232.105,6400,1774,2,1,280,14,14,6,4,204.000,0.5435,0.5435,1,true,true,true,0.1514,0.9014,0,0,0.1514,0.9014,0,0,0.0000,110.88,110.88
+1,20,6,0.25,cells,1.3,1.3,0.325,4,1,true,,186.261,6400,1774,2,1,280,7,7,3,4,204.000,0.5435,0.5429,1,true,true,true,0.1514,0.9014,0,0,0.3107,1.0607,0,0,0.1768,110.75,110.88
+2,40,12,0.25,cells,0.2,0.2,0.05,4,1,true,,1740.661,25600,9966,2,1,600,14,14,6,4,816.000,0.7633,0.7633,1,true,true,true,0.1514,0.9014,0,0,0.1514,0.9014,0,0,0.0000,622.88,622.88
+2,40,12,0.25,cells,1.3,1.3,0.325,4,1,true,,1597.568,25600,9966,2,1,600,7,7,3,4,816.000,0.7633,0.7632,1,true,true,true,0.1514,0.9014,0,0,0.3107,1.0607,0,0,0.1768,622.75,622.88

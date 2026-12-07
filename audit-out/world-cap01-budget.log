@@ -1,0 +1,5 @@
+scale=0.5  cs=0.5  reqErr=0.1 cellErr=0.2    ok=true finalMargin=   +0.368 discreteMargin=   +0.368 cov=  1.5% route=false verts=  6 polys=  2 ms=    11.7
+scale=0.5  cs=0.25 reqErr=0.1 cellErr=0.4    ok=true finalMargin=   +0.151 discreteMargin=   +0.151 cov= 15.4% route=true  verts= 14 polys=  6 ms=    16.9
+scale=1    cs=0.5  reqErr=0.1 cellErr=0.2    ok=true finalMargin=   +0.368 discreteMargin=   +0.368 cov= 46.0% route=true  verts= 10 polys=  4 ms=   149.2
+scale=1    cs=0.25 reqErr=0.1 cellErr=0.4    ok=true finalMargin=   +0.151 discreteMargin=   +0.151 cov= 54.4% route=true  verts= 14 polys=  6 ms=   185.6
+wrote /workspace/audit-out/world-cap01-budget

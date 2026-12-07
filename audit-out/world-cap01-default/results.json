@@ -1,0 +1,3334 @@
+{
+  "generated_at": "2026-12-07T10:44:02Z",
+  "parameters": {
+    "agent_climb": 0.4,
+    "agent_height": 2,
+    "agent_radius": 0.75,
+    "cell_height": 0.2,
+    "contour_error_semantics": {
+      "cell_sizes": [
+        0.5,
+        0.25
+      ],
+      "mode": "world",
+      "note": "The simplifier compares squared integer-cell distance; cells mode passes CLI values directly. World mode converts requested meters to cell units by dividing by cs.",
+      "requested_values": [
+        0.1
+      ],
+      "scales": [
+        0.5,
+        1
+      ],
+      "verify_step": 0.02
+    },
+    "max_edge_len_cells": 0,
+    "max_verts_per_poly": 6,
+    "partition": "monotone",
+    "radius_extra_cells": 0,
+    "radius_pad_world": 0,
+    "region_merge_area": 0,
+    "region_min_area": 0,
+    "slope_degrees": 45,
+    "verify_step_override": 0.02
+  },
+  "cases": [
+    {
+      "scale": 0.5,
+      "level_l": 10,
+      "arm_width": 3,
+      "cell_size": 0.5,
+      "error_mode": "world",
+      "requested_error": 0.1,
+      "error_cell_value_passed": 0.2,
+      "contour_error_world_tolerance": 0.1,
+      "radius_cells_ceil": 2,
+      "grid_radius_budget_world": 1,
+      "radius_pad_world": 0,
+      "radius_extra_cells": 0,
+      "build_ok": true,
+      "elapsed_ms": 12.615,
+      "timings_ms": {
+        "compact_ms": 0,
+        "contour_simplify_ms": 0.002,
+        "contour_trace_ms": 0.002,
+        "contours_ms": 0.007,
+        "erode_ms": 0.004,
+        "polymesh_ms": 0.014,
+        "raster_ms": 0.031,
+        "regions_ms": 0.016
+      },
+      "counts": {
+        "grid_cells": 400,
+        "raster_nonempty_cells": 204,
+        "compact_spans_before_erode": 129,
+        "walkable_spans_after_erode": 3,
+        "regions": 2,
+        "contours": 1,
+        "raw_contour_points": 8,
+        "simplified_contour_points": 6,
+        "poly_vertices": 6,
+        "polys": 2,
+        "max_poly_vert_count": 4
+      },
+      "coverage": {
+        "original_floor_area": 51,
+        "exact_radius_safe_center_area": 23.6976,
+        "discrete_area_ratio_of_original": 0.014705882352941176,
+        "final_area_ratio_of_original": 0.014705882352941176,
+        "final_area_ratio_of_exact_safe_domain": 0.031648774559449054,
+        "final_polygon_components": 1,
+        "arm_start": {
+          "x": 5,
+          "z": 1.5
+        },
+        "arm_goal": {
+          "x": 8.5,
+          "z": 6.5
+        },
+        "start_covered": false,
+        "goal_covered": false,
+        "route_connected_across_l": false,
+        "start_polygon": -1,
+        "goal_polygon": -1
+      },
+      "discrete": {
+        "polygons": 1,
+        "vertices": 8,
+        "area": 0.75,
+        "outer_edges": 8,
+        "safety": {
+          "valid": true,
+          "samples": 2275,
+          "min_signed_distance": 1.118033988749895,
+          "min_radius_margin": 0.3680339887498949,
+          "worst_point": {
+            "x": 7.5,
+            "z": 2
+          },
+          "outside_samples": 0,
+          "max_outside_depth": 0,
+          "violation_samples": 0,
+          "sampling_step": 0.02,
+          "exact_vertex_min_margin": 0.3680339887498949
+        },
+        "max_deviation_from_raw": 0,
+        "raw_point_count": 0,
+        "final_point_count": 0
+      },
+      "final": {
+        "polygons": 2,
+        "vertices": 8,
+        "area": 0.75,
+        "outer_edges": 8,
+        "safety": {
+          "valid": true,
+          "samples": 2420,
+          "min_signed_distance": 1.118033988749895,
+          "min_radius_margin": 0.3680339887498949,
+          "worst_point": {
+            "x": 7.5,
+            "z": 2
+          },
+          "outside_samples": 0,
+          "max_outside_depth": 0,
+          "violation_samples": 0,
+          "sampling_step": 0.02,
+          "exact_vertex_min_margin": 0.3680339887498949
+        },
+        "max_deviation_from_raw": 0,
+        "raw_point_count": 0,
+        "final_point_count": 0
+      },
+      "inner_corner": {
+        "x": 7,
+        "z": 3
+      }
+    },
+    {
+      "scale": 0.5,
+      "level_l": 10,
+      "arm_width": 3,
+      "cell_size": 0.25,
+      "error_mode": "world",
+      "requested_error": 0.1,
+      "error_cell_value_passed": 0.4,
+      "contour_error_world_tolerance": 0.1,
+      "radius_cells_ceil": 3,
+      "grid_radius_budget_world": 0.75,
+      "radius_pad_world": 0,
+      "radius_extra_cells": 0,
+      "build_ok": true,
+      "elapsed_ms": 22.302,
+      "timings_ms": {
+        "compact_ms": 0,
+        "contour_simplify_ms": 0.004,
+        "contour_trace_ms": 0.013,
+        "contours_ms": 0.025,
+        "erode_ms": 0.017,
+        "polymesh_ms": 0.033,
+        "raster_ms": 0.068,
+        "regions_ms": 0.026
+      },
+      "counts": {
+        "grid_cells": 1600,
+        "raster_nonempty_cells": 816,
+        "compact_spans_before_erode": 661,
+        "walkable_spans_after_erode": 246,
+        "regions": 2,
+        "contours": 1,
+        "raw_contour_points": 128,
+        "simplified_contour_points": 12,
+        "poly_vertices": 12,
+        "polys": 5,
+        "max_poly_vert_count": 4
+      },
+      "coverage": {
+        "original_floor_area": 51,
+        "exact_radius_safe_center_area": 23.6976,
+        "discrete_area_ratio_of_original": 0.3014705882352941,
+        "final_area_ratio_of_original": 0.3014705882352941,
+        "final_area_ratio_of_exact_safe_domain": 0.6487998784687057,
+        "final_polygon_components": 1,
+        "arm_start": {
+          "x": 5,
+          "z": 1.5
+        },
+        "arm_goal": {
+          "x": 8.5,
+          "z": 6.5
+        },
+        "start_covered": true,
+        "goal_covered": true,
+        "route_connected_across_l": true,
+        "start_polygon": 3,
+        "goal_polygon": 4
+      },
+      "discrete": {
+        "polygons": 1,
+        "vertices": 128,
+        "area": 15.375,
+        "outer_edges": 128,
+        "safety": {
+          "valid": true,
+          "samples": 41613,
+          "min_signed_distance": 0.7071067811865476,
+          "min_radius_margin": -0.04289321881345243,
+          "worst_point": {
+            "x": 7.5,
+            "z": 2.5
+          },
+          "outside_samples": 0,
+          "max_outside_depth": 0,
+          "violation_samples": 15,
+          "sampling_step": 0.02,
+          "exact_vertex_min_margin": -0.04289321881345243
+        },
+        "max_deviation_from_raw": 0,
+        "raw_point_count": 0,
+        "final_point_count": 0
+      },
+      "final": {
+        "polygons": 5,
+        "vertices": 20,
+        "area": 15.375,
+        "outer_edges": 20,
+        "safety": {
+          "valid": true,
+          "samples": 43230,
+          "min_signed_distance": 0.7071067811865476,
+          "min_radius_margin": -0.04289321881345243,
+          "worst_point": {
+            "x": 7.5,
+            "z": 2.5
+          },
+          "outside_samples": 0,
+          "max_outside_depth": 0,
+          "violation_samples": 15,
+          "sampling_step": 0.02,
+          "exact_vertex_min_margin": -0.04289321881345243
+        },
+        "max_deviation_from_raw": 0,
+        "raw_point_count": 0,
+        "final_point_count": 0
+      },
+      "inner_corner": {
+        "x": 7,
+        "z": 3
+      }
+    },
+    {
+      "scale": 1,
+      "level_l": 20,
+      "arm_width": 6,
+      "cell_size": 0.5,
+      "error_mode": "world",
+      "requested_error": 0.1,
+      "error_cell_value_passed": 0.2,
+      "contour_error_world_tolerance": 0.1,
+      "radius_cells_ceil": 2,
+      "grid_radius_budget_world": 1,
+      "radius_pad_world": 0,
+      "radius_extra_cells": 0,
+      "build_ok": true,
+      "elapsed_ms": 148.32,
+      "timings_ms": {
+        "compact_ms": 0,
+        "contour_simplify_ms": 0.003,
+        "contour_trace_ms": 0.009,
+        "contours_ms": 0.017,
+        "erode_ms": 0.015,
+        "polymesh_ms": 0.009,
+        "raster_ms": 0.061,
+        "regions_ms": 0.012
+      },
+      "counts": {
+        "grid_cells": 1600,
+        "raster_nonempty_cells": 816,
+        "compact_spans_before_erode": 661,
+        "walkable_spans_after_erode": 375,
+        "regions": 2,
+        "contours": 1,
+        "raw_contour_points": 136,
+        "simplified_contour_points": 10,
+        "poly_vertices": 10,
+        "polys": 4,
+        "max_poly_vert_count": 4
+      },
+      "coverage": {
+        "original_floor_area": 204,
+        "exact_radius_safe_center_area": 147.0976,
+        "discrete_area_ratio_of_original": 0.45955882352941174,
+        "final_area_ratio_of_original": 0.45955882352941174,
+        "final_area_ratio_of_exact_safe_domain": 0.6373319483118691,
+        "final_polygon_components": 1,
+        "arm_start": {
+          "x": 10,
+          "z": 3
+        },
+        "arm_goal": {
+          "x": 17,
+          "z": 13
+        },
+        "start_covered": true,
+        "goal_covered": true,
+        "route_connected_across_l": true,
+        "start_polygon": 2,
+        "goal_polygon": 3
+      },
+      "discrete": {
+        "polygons": 1,
+        "vertices": 136,
+        "area": 93.75,
+        "outer_edges": 136,
+        "safety": {
+          "valid": true,
+          "samples": 241175,
+          "min_signed_distance": 1.118033988749895,
+          "min_radius_margin": 0.3680339887498949,
+          "worst_point": {
+            "x": 14.5,
+            "z": 5
+          },
+          "outside_samples": 0,
+          "max_outside_depth": 0,
+          "violation_samples": 0,
+          "sampling_step": 0.02,
+          "exact_vertex_min_margin": 0.3680339887498949
+        },
+        "max_deviation_from_raw": 0,
+        "raw_point_count": 0,
+        "final_point_count": 0
+      },
+      "final": {
+        "polygons": 4,
+        "vertices": 16,
+        "area": 93.75,
+        "outer_edges": 16,
+        "safety": {
+          "valid": true,
+          "samples": 244165,
+          "min_signed_distance": 1.118033988749895,
+          "min_radius_margin": 0.3680339887498949,
+          "worst_point": {
+            "x": 14.5,
+            "z": 5
+          },
+          "outside_samples": 0,
+          "max_outside_depth": 0,
+          "violation_samples": 0,
+          "sampling_step": 0.02,
+          "exact_vertex_min_margin": 0.3680339887498949
+        },
+        "max_deviation_from_raw": 0,
+        "raw_point_count": 0,
+        "final_point_count": 0
+      },
+      "inner_corner": {
+        "x": 14,
+        "z": 6
+      }
+    },
+    {
+      "scale": 1,
+      "level_l": 20,
+      "arm_width": 6,
+      "cell_size": 0.25,
+      "error_mode": "world",
+      "requested_error": 0.1,
+      "error_cell_value_passed": 0.4,
+      "contour_error_world_tolerance": 0.1,
+      "radius_cells_ceil": 3,
+      "grid_radius_budget_world": 0.75,
+      "radius_pad_world": 0,
+      "radius_extra_cells": 0,
+      "build_ok": true,
+      "elapsed_ms": 209.141,
+      "timings_ms": {
+        "compact_ms": 0,
+        "contour_simplify_ms": 0.005,
+        "contour_trace_ms": 0.035,
+        "contours_ms": 0.054,
+        "erode_ms": 0.063,
+        "polymesh_ms": 0.014,
+        "raster_ms": 0.217,
+        "regions_ms": 0.044
+      },
+      "counts": {
+        "grid_cells": 6400,
+        "raster_nonempty_cells": 3264,
+        "compact_spans_before_erode": 2949,
+        "walkable_spans_after_erode": 2054,
+        "regions": 2,
+        "contours": 1,
+        "raw_contour_points": 288,
+        "simplified_contour_points": 12,
+        "poly_vertices": 12,
+        "polys": 5,
+        "max_poly_vert_count": 4
+      },
+      "coverage": {
+        "original_floor_area": 204,
+        "exact_radius_safe_center_area": 147.0976,
+        "discrete_area_ratio_of_original": 0.6292892156862745,
+        "final_area_ratio_of_original": 0.6292892156862745,
+        "final_area_ratio_of_exact_safe_domain": 0.8727198812217195,
+        "final_polygon_components": 1,
+        "arm_start": {
+          "x": 10,
+          "z": 3
+        },
+        "arm_goal": {
+          "x": 17,
+          "z": 13
+        },
+        "start_covered": true,
+        "goal_covered": true,
+        "route_connected_across_l": true,
+        "start_polygon": 3,
+        "goal_polygon": 4
+      },
+      "discrete": {
+        "polygons": 1,
+        "vertices": 288,
+        "area": 128.375,
+        "outer_edges": 288,
+        "safety": {
+          "valid": true,
+          "samples": 328137,
+          "min_signed_distance": 0.7071067811865476,
+          "min_radius_margin": -0.04289321881345243,
+          "worst_point": {
+            "x": 14.5,
+            "z": 5.5
+          },
+          "outside_samples": 0,
+          "max_outside_depth": 0,
+          "violation_samples": 15,
+          "sampling_step": 0.02,
+          "exact_vertex_min_margin": -0.04289321881345243
+        },
+        "max_deviation_from_raw": 0,
+        "raw_point_count": 0,
+        "final_point_count": 0
+      },
+      "final": {
+        "polygons": 5,
+        "vertices": 20,
+        "area": 128.375,
+        "outer_edges": 20,
+        "safety": {
+          "valid": true,
+          "samples": 333128,
+          "min_signed_distance": 0.7071067811865476,
+          "min_radius_margin": -0.04289321881345243,
+          "worst_point": {
+            "x": 14.5,
+            "z": 5.5
+          },
+          "outside_samples": 0,
+          "max_outside_depth": 0,
+          "violation_samples": 15,
+          "sampling_step": 0.02,
+          "exact_vertex_min_margin": -0.04289321881345243
+        },
+        "max_deviation_from_raw": 0,
+        "raw_point_count": 0,
+        "final_point_count": 0
+      },
+      "inner_corner": {
+        "x": 14,
+        "z": 6
+      }
+    }
+  ],
+  "polygons": [
+    {
+      "case": "s0.5_cs0.5_e0.1",
+      "name": "raw-region-1",
+      "layer": "discrete",
+      "points": [
+        {
+          "x": 7.5,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 2.5
+        },
+        {
+          "x": 8.5,
+          "z": 2.5
+        },
+        {
+          "x": 8.5,
+          "z": 2
+        },
+        {
+          "x": 8.5,
+          "z": 1.5
+        },
+        {
+          "x": 8,
+          "z": 1.5
+        },
+        {
+          "x": 7.5,
+          "z": 1.5
+        }
+      ],
+      "area": -0.75
+    },
+    {
+      "case": "s0.5_cs0.5_e0.1",
+      "name": "simplified-region-1",
+      "layer": "final-contour",
+      "points": [
+        {
+          "x": 7.5,
+          "z": 1.5
+        },
+        {
+          "x": 7.5,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 2.5
+        },
+        {
+          "x": 8.5,
+          "z": 2.5
+        },
+        {
+          "x": 8.5,
+          "z": 1.5
+        }
+      ],
+      "area": -0.75
+    },
+    {
+      "case": "s0.5_cs0.5_e0.1",
+      "name": "poly-0",
+      "layer": "final",
+      "points": [
+        {
+          "x": 7.5,
+          "z": 1.5
+        },
+        {
+          "x": 7.5,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 2
+        },
+        {
+          "x": 8.5,
+          "z": 1.5
+        }
+      ],
+      "area": -0.375
+    },
+    {
+      "case": "s0.5_cs0.5_e0.1",
+      "name": "poly-1",
+      "layer": "final",
+      "points": [
+        {
+          "x": 8,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 2.5
+        },
+        {
+          "x": 8.5,
+          "z": 2.5
+        },
+        {
+          "x": 8.5,
+          "z": 1.5
+        }
+      ],
+      "area": -0.375
+    },
+    {
+      "case": "s0.5_cs0.25_e0.1",
+      "name": "raw-region-1",
+      "layer": "discrete",
+      "points": [
+        {
+          "x": 1,
+          "z": 1.25
+        },
+        {
+          "x": 1,
+          "z": 1.5
+        },
+        {
+          "x": 1,
+          "z": 1.75
+        },
+        {
+          "x": 1,
+          "z": 2
+        },
+        {
+          "x": 1.25,
+          "z": 2
+        },
+        {
+          "x": 1.5,
+          "z": 2
+        },
+        {
+          "x": 1.75,
+          "z": 2
+        },
+        {
+          "x": 2,
+          "z": 2
+        },
+        {
+          "x": 2.25,
+          "z": 2
+        },
+        {
+          "x": 2.5,
+          "z": 2
+        },
+        {
+          "x": 2.75,
+          "z": 2
+        },
+        {
+          "x": 3,
+          "z": 2
+        },
+        {
+          "x": 3.25,
+          "z": 2
+        },
+        {
+          "x": 3.5,
+          "z": 2
+        },
+        {
+          "x": 3.75,
+          "z": 2
+        },
+        {
+          "x": 4,
+          "z": 2
+        },
+        {
+          "x": 4.25,
+          "z": 2
+        },
+        {
+          "x": 4.5,
+          "z": 2
+        },
+        {
+          "x": 4.75,
+          "z": 2
+        },
+        {
+          "x": 5,
+          "z": 2
+        },
+        {
+          "x": 5.25,
+          "z": 2
+        },
+        {
+          "x": 5.5,
+          "z": 2
+        },
+        {
+          "x": 5.75,
+          "z": 2
+        },
+        {
+          "x": 6,
+          "z": 2
+        },
+        {
+          "x": 6.25,
+          "z": 2
+        },
+        {
+          "x": 6.5,
+          "z": 2
+        },
+        {
+          "x": 6.75,
+          "z": 2
+        },
+        {
+          "x": 7,
+          "z": 2
+        },
+        {
+          "x": 7.25,
+          "z": 2
+        },
+        {
+          "x": 7.25,
+          "z": 2.25
+        },
+        {
+          "x": 7.5,
+          "z": 2.25
+        },
+        {
+          "x": 7.5,
+          "z": 2.5
+        },
+        {
+          "x": 7.75,
+          "z": 2.5
+        },
+        {
+          "x": 7.75,
+          "z": 2.75
+        },
+        {
+          "x": 8,
+          "z": 2.75
+        },
+        {
+          "x": 8,
+          "z": 3
+        },
+        {
+          "x": 8,
+          "z": 3.25
+        },
+        {
+          "x": 8,
+          "z": 3.5
+        },
+        {
+          "x": 8,
+          "z": 3.75
+        },
+        {
+          "x": 8,
+          "z": 4
+        },
+        {
+          "x": 8,
+          "z": 4.25
+        },
+        {
+          "x": 8,
+          "z": 4.5
+        },
+        {
+          "x": 8,
+          "z": 4.75
+        },
+        {
+          "x": 8,
+          "z": 5
+        },
+        {
+          "x": 8,
+          "z": 5.25
+        },
+        {
+          "x": 8,
+          "z": 5.5
+        },
+        {
+          "x": 8,
+          "z": 5.75
+        },
+        {
+          "x": 8,
+          "z": 6
+        },
+        {
+          "x": 8,
+          "z": 6.25
+        },
+        {
+          "x": 8,
+          "z": 6.5
+        },
+        {
+          "x": 8,
+          "z": 6.75
+        },
+        {
+          "x": 8,
+          "z": 7
+        },
+        {
+          "x": 8,
+          "z": 7.25
+        },
+        {
+          "x": 8,
+          "z": 7.5
+        },
+        {
+          "x": 8,
+          "z": 7.75
+        },
+        {
+          "x": 8,
+          "z": 8
+        },
+        {
+          "x": 8,
+          "z": 8.25
+        },
+        {
+          "x": 8,
+          "z": 8.5
+        },
+        {
+          "x": 8,
+          "z": 8.75
+        },
+        {
+          "x": 8,
+          "z": 9
+        },
+        {
+          "x": 8.25,
+          "z": 9
+        },
+        {
+          "x": 8.5,
+          "z": 9
+        },
+        {
+          "x": 8.75,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 8.75
+        },
+        {
+          "x": 9,
+          "z": 8.5
+        },
+        {
+          "x": 9,
+          "z": 8.25
+        },
+        {
+          "x": 9,
+          "z": 8
+        },
+        {
+          "x": 9,
+          "z": 7.75
+        },
+        {
+          "x": 9,
+          "z": 7.5
+        },
+        {
+          "x": 9,
+          "z": 7.25
+        },
+        {
+          "x": 9,
+          "z": 7
+        },
+        {
+          "x": 9,
+          "z": 6.75
+        },
+        {
+          "x": 9,
+          "z": 6.5
+        },
+        {
+          "x": 9,
+          "z": 6.25
+        },
+        {
+          "x": 9,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 5.75
+        },
+        {
+          "x": 9,
+          "z": 5.5
+        },
+        {
+          "x": 9,
+          "z": 5.25
+        },
+        {
+          "x": 9,
+          "z": 5
+        },
+        {
+          "x": 9,
+          "z": 4.75
+        },
+        {
+          "x": 9,
+          "z": 4.5
+        },
+        {
+          "x": 9,
+          "z": 4.25
+        },
+        {
+          "x": 9,
+          "z": 4
+        },
+        {
+          "x": 9,
+          "z": 3.75
+        },
+        {
+          "x": 9,
+          "z": 3.5
+        },
+        {
+          "x": 9,
+          "z": 3.25
+        },
+        {
+          "x": 9,
+          "z": 3
+        },
+        {
+          "x": 9,
+          "z": 2.75
+        },
+        {
+          "x": 9,
+          "z": 2.5
+        },
+        {
+          "x": 9,
+          "z": 2.25
+        },
+        {
+          "x": 9,
+          "z": 2
+        },
+        {
+          "x": 9,
+          "z": 1.75
+        },
+        {
+          "x": 9,
+          "z": 1.5
+        },
+        {
+          "x": 9,
+          "z": 1.25
+        },
+        {
+          "x": 9,
+          "z": 1
+        },
+        {
+          "x": 8.75,
+          "z": 1
+        },
+        {
+          "x": 8.5,
+          "z": 1
+        },
+        {
+          "x": 8.25,
+          "z": 1
+        },
+        {
+          "x": 8,
+          "z": 1
+        },
+        {
+          "x": 7.75,
+          "z": 1
+        },
+        {
+          "x": 7.5,
+          "z": 1
+        },
+        {
+          "x": 7.25,
+          "z": 1
+        },
+        {
+          "x": 7,
+          "z": 1
+        },
+        {
+          "x": 6.75,
+          "z": 1
+        },
+        {
+          "x": 6.5,
+          "z": 1
+        },
+        {
+          "x": 6.25,
+          "z": 1
+        },
+        {
+          "x": 6,
+          "z": 1
+        },
+        {
+          "x": 5.75,
+          "z": 1
+        },
+        {
+          "x": 5.5,
+          "z": 1
+        },
+        {
+          "x": 5.25,
+          "z": 1
+        },
+        {
+          "x": 5,
+          "z": 1
+        },
+        {
+          "x": 4.75,
+          "z": 1
+        },
+        {
+          "x": 4.5,
+          "z": 1
+        },
+        {
+          "x": 4.25,
+          "z": 1
+        },
+        {
+          "x": 4,
+          "z": 1
+        },
+        {
+          "x": 3.75,
+          "z": 1
+        },
+        {
+          "x": 3.5,
+          "z": 1
+        },
+        {
+          "x": 3.25,
+          "z": 1
+        },
+        {
+          "x": 3,
+          "z": 1
+        },
+        {
+          "x": 2.75,
+          "z": 1
+        },
+        {
+          "x": 2.5,
+          "z": 1
+        },
+        {
+          "x": 2.25,
+          "z": 1
+        },
+        {
+          "x": 2,
+          "z": 1
+        },
+        {
+          "x": 1.75,
+          "z": 1
+        },
+        {
+          "x": 1.5,
+          "z": 1
+        },
+        {
+          "x": 1.25,
+          "z": 1
+        },
+        {
+          "x": 1,
+          "z": 1
+        }
+      ],
+      "area": -15.375
+    },
+    {
+      "case": "s0.5_cs0.25_e0.1",
+      "name": "simplified-region-1",
+      "layer": "final-contour",
+      "points": [
+        {
+          "x": 1,
+          "z": 1
+        },
+        {
+          "x": 1,
+          "z": 2
+        },
+        {
+          "x": 7.25,
+          "z": 2
+        },
+        {
+          "x": 7.25,
+          "z": 2.25
+        },
+        {
+          "x": 7.5,
+          "z": 2.25
+        },
+        {
+          "x": 7.5,
+          "z": 2.5
+        },
+        {
+          "x": 7.75,
+          "z": 2.5
+        },
+        {
+          "x": 7.75,
+          "z": 2.75
+        },
+        {
+          "x": 8,
+          "z": 2.75
+        },
+        {
+          "x": 8,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 1
+        }
+      ],
+      "area": -15.375
+    },
+    {
+      "case": "s0.5_cs0.25_e0.1",
+      "name": "poly-0",
+      "layer": "final",
+      "points": [
+        {
+          "x": 7.25,
+          "z": 2
+        },
+        {
+          "x": 7.25,
+          "z": 2.25
+        },
+        {
+          "x": 7.5,
+          "z": 2.25
+        },
+        {
+          "x": 9,
+          "z": 1
+        }
+      ],
+      "area": -0.375
+    },
+    {
+      "case": "s0.5_cs0.25_e0.1",
+      "name": "poly-1",
+      "layer": "final",
+      "points": [
+        {
+          "x": 7.5,
+          "z": 2.25
+        },
+        {
+          "x": 7.5,
+          "z": 2.5
+        },
+        {
+          "x": 7.75,
+          "z": 2.5
+        },
+        {
+          "x": 9,
+          "z": 1
+        }
+      ],
+      "area": -0.375
+    },
+    {
+      "case": "s0.5_cs0.25_e0.1",
+      "name": "poly-2",
+      "layer": "final",
+      "points": [
+        {
+          "x": 7.75,
+          "z": 2.5
+        },
+        {
+          "x": 7.75,
+          "z": 2.75
+        },
+        {
+          "x": 8,
+          "z": 2.75
+        },
+        {
+          "x": 9,
+          "z": 1
+        }
+      ],
+      "area": -0.375
+    },
+    {
+      "case": "s0.5_cs0.25_e0.1",
+      "name": "poly-3",
+      "layer": "final",
+      "points": [
+        {
+          "x": 1,
+          "z": 1
+        },
+        {
+          "x": 1,
+          "z": 2
+        },
+        {
+          "x": 7.25,
+          "z": 2
+        },
+        {
+          "x": 9,
+          "z": 1
+        }
+      ],
+      "area": -7.125
+    },
+    {
+      "case": "s0.5_cs0.25_e0.1",
+      "name": "poly-4",
+      "layer": "final",
+      "points": [
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 1
+        },
+        {
+          "x": 8,
+          "z": 2.75
+        },
+        {
+          "x": 8,
+          "z": 9
+        }
+      ],
+      "area": -7.125
+    },
+    {
+      "case": "s1_cs0.5_e0.1",
+      "name": "raw-region-1",
+      "layer": "discrete",
+      "points": [
+        {
+          "x": 1.5,
+          "z": 2
+        },
+        {
+          "x": 1.5,
+          "z": 2.5
+        },
+        {
+          "x": 1.5,
+          "z": 3
+        },
+        {
+          "x": 1.5,
+          "z": 3.5
+        },
+        {
+          "x": 1.5,
+          "z": 4
+        },
+        {
+          "x": 1.5,
+          "z": 4.5
+        },
+        {
+          "x": 2,
+          "z": 4.5
+        },
+        {
+          "x": 2.5,
+          "z": 4.5
+        },
+        {
+          "x": 3,
+          "z": 4.5
+        },
+        {
+          "x": 3.5,
+          "z": 4.5
+        },
+        {
+          "x": 4,
+          "z": 4.5
+        },
+        {
+          "x": 4.5,
+          "z": 4.5
+        },
+        {
+          "x": 5,
+          "z": 4.5
+        },
+        {
+          "x": 5.5,
+          "z": 4.5
+        },
+        {
+          "x": 6,
+          "z": 4.5
+        },
+        {
+          "x": 6.5,
+          "z": 4.5
+        },
+        {
+          "x": 7,
+          "z": 4.5
+        },
+        {
+          "x": 7.5,
+          "z": 4.5
+        },
+        {
+          "x": 8,
+          "z": 4.5
+        },
+        {
+          "x": 8.5,
+          "z": 4.5
+        },
+        {
+          "x": 9,
+          "z": 4.5
+        },
+        {
+          "x": 9.5,
+          "z": 4.5
+        },
+        {
+          "x": 10,
+          "z": 4.5
+        },
+        {
+          "x": 10.5,
+          "z": 4.5
+        },
+        {
+          "x": 11,
+          "z": 4.5
+        },
+        {
+          "x": 11.5,
+          "z": 4.5
+        },
+        {
+          "x": 12,
+          "z": 4.5
+        },
+        {
+          "x": 12.5,
+          "z": 4.5
+        },
+        {
+          "x": 13,
+          "z": 4.5
+        },
+        {
+          "x": 13.5,
+          "z": 4.5
+        },
+        {
+          "x": 14,
+          "z": 4.5
+        },
+        {
+          "x": 14.5,
+          "z": 4.5
+        },
+        {
+          "x": 14.5,
+          "z": 5
+        },
+        {
+          "x": 15,
+          "z": 5
+        },
+        {
+          "x": 15,
+          "z": 5.5
+        },
+        {
+          "x": 15.5,
+          "z": 5.5
+        },
+        {
+          "x": 15.5,
+          "z": 6
+        },
+        {
+          "x": 15.5,
+          "z": 6.5
+        },
+        {
+          "x": 15.5,
+          "z": 7
+        },
+        {
+          "x": 15.5,
+          "z": 7.5
+        },
+        {
+          "x": 15.5,
+          "z": 8
+        },
+        {
+          "x": 15.5,
+          "z": 8.5
+        },
+        {
+          "x": 15.5,
+          "z": 9
+        },
+        {
+          "x": 15.5,
+          "z": 9.5
+        },
+        {
+          "x": 15.5,
+          "z": 10
+        },
+        {
+          "x": 15.5,
+          "z": 10.5
+        },
+        {
+          "x": 15.5,
+          "z": 11
+        },
+        {
+          "x": 15.5,
+          "z": 11.5
+        },
+        {
+          "x": 15.5,
+          "z": 12
+        },
+        {
+          "x": 15.5,
+          "z": 12.5
+        },
+        {
+          "x": 15.5,
+          "z": 13
+        },
+        {
+          "x": 15.5,
+          "z": 13.5
+        },
+        {
+          "x": 15.5,
+          "z": 14
+        },
+        {
+          "x": 15.5,
+          "z": 14.5
+        },
+        {
+          "x": 15.5,
+          "z": 15
+        },
+        {
+          "x": 15.5,
+          "z": 15.5
+        },
+        {
+          "x": 15.5,
+          "z": 16
+        },
+        {
+          "x": 15.5,
+          "z": 16.5
+        },
+        {
+          "x": 15.5,
+          "z": 17
+        },
+        {
+          "x": 15.5,
+          "z": 17.5
+        },
+        {
+          "x": 15.5,
+          "z": 18
+        },
+        {
+          "x": 15.5,
+          "z": 18.5
+        },
+        {
+          "x": 16,
+          "z": 18.5
+        },
+        {
+          "x": 16.5,
+          "z": 18.5
+        },
+        {
+          "x": 17,
+          "z": 18.5
+        },
+        {
+          "x": 17.5,
+          "z": 18.5
+        },
+        {
+          "x": 18,
+          "z": 18.5
+        },
+        {
+          "x": 18.5,
+          "z": 18.5
+        },
+        {
+          "x": 18.5,
+          "z": 18
+        },
+        {
+          "x": 18.5,
+          "z": 17.5
+        },
+        {
+          "x": 18.5,
+          "z": 17
+        },
+        {
+          "x": 18.5,
+          "z": 16.5
+        },
+        {
+          "x": 18.5,
+          "z": 16
+        },
+        {
+          "x": 18.5,
+          "z": 15.5
+        },
+        {
+          "x": 18.5,
+          "z": 15
+        },
+        {
+          "x": 18.5,
+          "z": 14.5
+        },
+        {
+          "x": 18.5,
+          "z": 14
+        },
+        {
+          "x": 18.5,
+          "z": 13.5
+        },
+        {
+          "x": 18.5,
+          "z": 13
+        },
+        {
+          "x": 18.5,
+          "z": 12.5
+        },
+        {
+          "x": 18.5,
+          "z": 12
+        },
+        {
+          "x": 18.5,
+          "z": 11.5
+        },
+        {
+          "x": 18.5,
+          "z": 11
+        },
+        {
+          "x": 18.5,
+          "z": 10.5
+        },
+        {
+          "x": 18.5,
+          "z": 10
+        },
+        {
+          "x": 18.5,
+          "z": 9.5
+        },
+        {
+          "x": 18.5,
+          "z": 9
+        },
+        {
+          "x": 18.5,
+          "z": 8.5
+        },
+        {
+          "x": 18.5,
+          "z": 8
+        },
+        {
+          "x": 18.5,
+          "z": 7.5
+        },
+        {
+          "x": 18.5,
+          "z": 7
+        },
+        {
+          "x": 18.5,
+          "z": 6.5
+        },
+        {
+          "x": 18.5,
+          "z": 6
+        },
+        {
+          "x": 18.5,
+          "z": 5.5
+        },
+        {
+          "x": 18.5,
+          "z": 5
+        },
+        {
+          "x": 18.5,
+          "z": 4.5
+        },
+        {
+          "x": 18.5,
+          "z": 4
+        },
+        {
+          "x": 18.5,
+          "z": 3.5
+        },
+        {
+          "x": 18.5,
+          "z": 3
+        },
+        {
+          "x": 18.5,
+          "z": 2.5
+        },
+        {
+          "x": 18.5,
+          "z": 2
+        },
+        {
+          "x": 18.5,
+          "z": 1.5
+        },
+        {
+          "x": 18,
+          "z": 1.5
+        },
+        {
+          "x": 17.5,
+          "z": 1.5
+        },
+        {
+          "x": 17,
+          "z": 1.5
+        },
+        {
+          "x": 16.5,
+          "z": 1.5
+        },
+        {
+          "x": 16,
+          "z": 1.5
+        },
+        {
+          "x": 15.5,
+          "z": 1.5
+        },
+        {
+          "x": 15,
+          "z": 1.5
+        },
+        {
+          "x": 14.5,
+          "z": 1.5
+        },
+        {
+          "x": 14,
+          "z": 1.5
+        },
+        {
+          "x": 13.5,
+          "z": 1.5
+        },
+        {
+          "x": 13,
+          "z": 1.5
+        },
+        {
+          "x": 12.5,
+          "z": 1.5
+        },
+        {
+          "x": 12,
+          "z": 1.5
+        },
+        {
+          "x": 11.5,
+          "z": 1.5
+        },
+        {
+          "x": 11,
+          "z": 1.5
+        },
+        {
+          "x": 10.5,
+          "z": 1.5
+        },
+        {
+          "x": 10,
+          "z": 1.5
+        },
+        {
+          "x": 9.5,
+          "z": 1.5
+        },
+        {
+          "x": 9,
+          "z": 1.5
+        },
+        {
+          "x": 8.5,
+          "z": 1.5
+        },
+        {
+          "x": 8,
+          "z": 1.5
+        },
+        {
+          "x": 7.5,
+          "z": 1.5
+        },
+        {
+          "x": 7,
+          "z": 1.5
+        },
+        {
+          "x": 6.5,
+          "z": 1.5
+        },
+        {
+          "x": 6,
+          "z": 1.5
+        },
+        {
+          "x": 5.5,
+          "z": 1.5
+        },
+        {
+          "x": 5,
+          "z": 1.5
+        },
+        {
+          "x": 4.5,
+          "z": 1.5
+        },
+        {
+          "x": 4,
+          "z": 1.5
+        },
+        {
+          "x": 3.5,
+          "z": 1.5
+        },
+        {
+          "x": 3,
+          "z": 1.5
+        },
+        {
+          "x": 2.5,
+          "z": 1.5
+        },
+        {
+          "x": 2,
+          "z": 1.5
+        },
+        {
+          "x": 1.5,
+          "z": 1.5
+        }
+      ],
+      "area": -93.75
+    },
+    {
+      "case": "s1_cs0.5_e0.1",
+      "name": "simplified-region-1",
+      "layer": "final-contour",
+      "points": [
+        {
+          "x": 1.5,
+          "z": 1.5
+        },
+        {
+          "x": 1.5,
+          "z": 4.5
+        },
+        {
+          "x": 14.5,
+          "z": 4.5
+        },
+        {
+          "x": 14.5,
+          "z": 5
+        },
+        {
+          "x": 15,
+          "z": 5
+        },
+        {
+          "x": 15,
+          "z": 5.5
+        },
+        {
+          "x": 15.5,
+          "z": 5.5
+        },
+        {
+          "x": 15.5,
+          "z": 18.5
+        },
+        {
+          "x": 18.5,
+          "z": 18.5
+        },
+        {
+          "x": 18.5,
+          "z": 1.5
+        }
+      ],
+      "area": -93.75
+    },
+    {
+      "case": "s1_cs0.5_e0.1",
+      "name": "poly-0",
+      "layer": "final",
+      "points": [
+        {
+          "x": 14.5,
+          "z": 4.5
+        },
+        {
+          "x": 14.5,
+          "z": 5
+        },
+        {
+          "x": 15,
+          "z": 5
+        },
+        {
+          "x": 18.5,
+          "z": 1.5
+        }
+      ],
+      "area": -1.875
+    },
+    {
+      "case": "s1_cs0.5_e0.1",
+      "name": "poly-1",
+      "layer": "final",
+      "points": [
+        {
+          "x": 15,
+          "z": 5
+        },
+        {
+          "x": 15,
+          "z": 5.5
+        },
+        {
+          "x": 15.5,
+          "z": 5.5
+        },
+        {
+          "x": 18.5,
+          "z": 1.5
+        }
+      ],
+      "area": -1.875
+    },
+    {
+      "case": "s1_cs0.5_e0.1",
+      "name": "poly-2",
+      "layer": "final",
+      "points": [
+        {
+          "x": 1.5,
+          "z": 1.5
+        },
+        {
+          "x": 1.5,
+          "z": 4.5
+        },
+        {
+          "x": 14.5,
+          "z": 4.5
+        },
+        {
+          "x": 18.5,
+          "z": 1.5
+        }
+      ],
+      "area": -45
+    },
+    {
+      "case": "s1_cs0.5_e0.1",
+      "name": "poly-3",
+      "layer": "final",
+      "points": [
+        {
+          "x": 18.5,
+          "z": 18.5
+        },
+        {
+          "x": 18.5,
+          "z": 1.5
+        },
+        {
+          "x": 15.5,
+          "z": 5.5
+        },
+        {
+          "x": 15.5,
+          "z": 18.5
+        }
+      ],
+      "area": -45
+    },
+    {
+      "case": "s1_cs0.25_e0.1",
+      "name": "raw-region-1",
+      "layer": "discrete",
+      "points": [
+        {
+          "x": 1,
+          "z": 1.25
+        },
+        {
+          "x": 1,
+          "z": 1.5
+        },
+        {
+          "x": 1,
+          "z": 1.75
+        },
+        {
+          "x": 1,
+          "z": 2
+        },
+        {
+          "x": 1,
+          "z": 2.25
+        },
+        {
+          "x": 1,
+          "z": 2.5
+        },
+        {
+          "x": 1,
+          "z": 2.75
+        },
+        {
+          "x": 1,
+          "z": 3
+        },
+        {
+          "x": 1,
+          "z": 3.25
+        },
+        {
+          "x": 1,
+          "z": 3.5
+        },
+        {
+          "x": 1,
+          "z": 3.75
+        },
+        {
+          "x": 1,
+          "z": 4
+        },
+        {
+          "x": 1,
+          "z": 4.25
+        },
+        {
+          "x": 1,
+          "z": 4.5
+        },
+        {
+          "x": 1,
+          "z": 4.75
+        },
+        {
+          "x": 1,
+          "z": 5
+        },
+        {
+          "x": 1.25,
+          "z": 5
+        },
+        {
+          "x": 1.5,
+          "z": 5
+        },
+        {
+          "x": 1.75,
+          "z": 5
+        },
+        {
+          "x": 2,
+          "z": 5
+        },
+        {
+          "x": 2.25,
+          "z": 5
+        },
+        {
+          "x": 2.5,
+          "z": 5
+        },
+        {
+          "x": 2.75,
+          "z": 5
+        },
+        {
+          "x": 3,
+          "z": 5
+        },
+        {
+          "x": 3.25,
+          "z": 5
+        },
+        {
+          "x": 3.5,
+          "z": 5
+        },
+        {
+          "x": 3.75,
+          "z": 5
+        },
+        {
+          "x": 4,
+          "z": 5
+        },
+        {
+          "x": 4.25,
+          "z": 5
+        },
+        {
+          "x": 4.5,
+          "z": 5
+        },
+        {
+          "x": 4.75,
+          "z": 5
+        },
+        {
+          "x": 5,
+          "z": 5
+        },
+        {
+          "x": 5.25,
+          "z": 5
+        },
+        {
+          "x": 5.5,
+          "z": 5
+        },
+        {
+          "x": 5.75,
+          "z": 5
+        },
+        {
+          "x": 6,
+          "z": 5
+        },
+        {
+          "x": 6.25,
+          "z": 5
+        },
+        {
+          "x": 6.5,
+          "z": 5
+        },
+        {
+          "x": 6.75,
+          "z": 5
+        },
+        {
+          "x": 7,
+          "z": 5
+        },
+        {
+          "x": 7.25,
+          "z": 5
+        },
+        {
+          "x": 7.5,
+          "z": 5
+        },
+        {
+          "x": 7.75,
+          "z": 5
+        },
+        {
+          "x": 8,
+          "z": 5
+        },
+        {
+          "x": 8.25,
+          "z": 5
+        },
+        {
+          "x": 8.5,
+          "z": 5
+        },
+        {
+          "x": 8.75,
+          "z": 5
+        },
+        {
+          "x": 9,
+          "z": 5
+        },
+        {
+          "x": 9.25,
+          "z": 5
+        },
+        {
+          "x": 9.5,
+          "z": 5
+        },
+        {
+          "x": 9.75,
+          "z": 5
+        },
+        {
+          "x": 10,
+          "z": 5
+        },
+        {
+          "x": 10.25,
+          "z": 5
+        },
+        {
+          "x": 10.5,
+          "z": 5
+        },
+        {
+          "x": 10.75,
+          "z": 5
+        },
+        {
+          "x": 11,
+          "z": 5
+        },
+        {
+          "x": 11.25,
+          "z": 5
+        },
+        {
+          "x": 11.5,
+          "z": 5
+        },
+        {
+          "x": 11.75,
+          "z": 5
+        },
+        {
+          "x": 12,
+          "z": 5
+        },
+        {
+          "x": 12.25,
+          "z": 5
+        },
+        {
+          "x": 12.5,
+          "z": 5
+        },
+        {
+          "x": 12.75,
+          "z": 5
+        },
+        {
+          "x": 13,
+          "z": 5
+        },
+        {
+          "x": 13.25,
+          "z": 5
+        },
+        {
+          "x": 13.5,
+          "z": 5
+        },
+        {
+          "x": 13.75,
+          "z": 5
+        },
+        {
+          "x": 14,
+          "z": 5
+        },
+        {
+          "x": 14.25,
+          "z": 5
+        },
+        {
+          "x": 14.25,
+          "z": 5.25
+        },
+        {
+          "x": 14.5,
+          "z": 5.25
+        },
+        {
+          "x": 14.5,
+          "z": 5.5
+        },
+        {
+          "x": 14.75,
+          "z": 5.5
+        },
+        {
+          "x": 14.75,
+          "z": 5.75
+        },
+        {
+          "x": 15,
+          "z": 5.75
+        },
+        {
+          "x": 15,
+          "z": 6
+        },
+        {
+          "x": 15,
+          "z": 6.25
+        },
+        {
+          "x": 15,
+          "z": 6.5
+        },
+        {
+          "x": 15,
+          "z": 6.75
+        },
+        {
+          "x": 15,
+          "z": 7
+        },
+        {
+          "x": 15,
+          "z": 7.25
+        },
+        {
+          "x": 15,
+          "z": 7.5
+        },
+        {
+          "x": 15,
+          "z": 7.75
+        },
+        {
+          "x": 15,
+          "z": 8
+        },
+        {
+          "x": 15,
+          "z": 8.25
+        },
+        {
+          "x": 15,
+          "z": 8.5
+        },
+        {
+          "x": 15,
+          "z": 8.75
+        },
+        {
+          "x": 15,
+          "z": 9
+        },
+        {
+          "x": 15,
+          "z": 9.25
+        },
+        {
+          "x": 15,
+          "z": 9.5
+        },
+        {
+          "x": 15,
+          "z": 9.75
+        },
+        {
+          "x": 15,
+          "z": 10
+        },
+        {
+          "x": 15,
+          "z": 10.25
+        },
+        {
+          "x": 15,
+          "z": 10.5
+        },
+        {
+          "x": 15,
+          "z": 10.75
+        },
+        {
+          "x": 15,
+          "z": 11
+        },
+        {
+          "x": 15,
+          "z": 11.25
+        },
+        {
+          "x": 15,
+          "z": 11.5
+        },
+        {
+          "x": 15,
+          "z": 11.75
+        },
+        {
+          "x": 15,
+          "z": 12
+        },
+        {
+          "x": 15,
+          "z": 12.25
+        },
+        {
+          "x": 15,
+          "z": 12.5
+        },
+        {
+          "x": 15,
+          "z": 12.75
+        },
+        {
+          "x": 15,
+          "z": 13
+        },
+        {
+          "x": 15,
+          "z": 13.25
+        },
+        {
+          "x": 15,
+          "z": 13.5
+        },
+        {
+          "x": 15,
+          "z": 13.75
+        },
+        {
+          "x": 15,
+          "z": 14
+        },
+        {
+          "x": 15,
+          "z": 14.25
+        },
+        {
+          "x": 15,
+          "z": 14.5
+        },
+        {
+          "x": 15,
+          "z": 14.75
+        },
+        {
+          "x": 15,
+          "z": 15
+        },
+        {
+          "x": 15,
+          "z": 15.25
+        },
+        {
+          "x": 15,
+          "z": 15.5
+        },
+        {
+          "x": 15,
+          "z": 15.75
+        },
+        {
+          "x": 15,
+          "z": 16
+        },
+        {
+          "x": 15,
+          "z": 16.25
+        },
+        {
+          "x": 15,
+          "z": 16.5
+        },
+        {
+          "x": 15,
+          "z": 16.75
+        },
+        {
+          "x": 15,
+          "z": 17
+        },
+        {
+          "x": 15,
+          "z": 17.25
+        },
+        {
+          "x": 15,
+          "z": 17.5
+        },
+        {
+          "x": 15,
+          "z": 17.75
+        },
+        {
+          "x": 15,
+          "z": 18
+        },
+        {
+          "x": 15,
+          "z": 18.25
+        },
+        {
+          "x": 15,
+          "z": 18.5
+        },
+        {
+          "x": 15,
+          "z": 18.75
+        },
+        {
+          "x": 15,
+          "z": 19
+        },
+        {
+          "x": 15.25,
+          "z": 19
+        },
+        {
+          "x": 15.5,
+          "z": 19
+        },
+        {
+          "x": 15.75,
+          "z": 19
+        },
+        {
+          "x": 16,
+          "z": 19
+        },
+        {
+          "x": 16.25,
+          "z": 19
+        },
+        {
+          "x": 16.5,
+          "z": 19
+        },
+        {
+          "x": 16.75,
+          "z": 19
+        },
+        {
+          "x": 17,
+          "z": 19
+        },
+        {
+          "x": 17.25,
+          "z": 19
+        },
+        {
+          "x": 17.5,
+          "z": 19
+        },
+        {
+          "x": 17.75,
+          "z": 19
+        },
+        {
+          "x": 18,
+          "z": 19
+        },
+        {
+          "x": 18.25,
+          "z": 19
+        },
+        {
+          "x": 18.5,
+          "z": 19
+        },
+        {
+          "x": 18.75,
+          "z": 19
+        },
+        {
+          "x": 19,
+          "z": 19
+        },
+        {
+          "x": 19,
+          "z": 18.75
+        },
+        {
+          "x": 19,
+          "z": 18.5
+        },
+        {
+          "x": 19,
+          "z": 18.25
+        },
+        {
+          "x": 19,
+          "z": 18
+        },
+        {
+          "x": 19,
+          "z": 17.75
+        },
+        {
+          "x": 19,
+          "z": 17.5
+        },
+        {
+          "x": 19,
+          "z": 17.25
+        },
+        {
+          "x": 19,
+          "z": 17
+        },
+        {
+          "x": 19,
+          "z": 16.75
+        },
+        {
+          "x": 19,
+          "z": 16.5
+        },
+        {
+          "x": 19,
+          "z": 16.25
+        },
+        {
+          "x": 19,
+          "z": 16
+        },
+        {
+          "x": 19,
+          "z": 15.75
+        },
+        {
+          "x": 19,
+          "z": 15.5
+        },
+        {
+          "x": 19,
+          "z": 15.25
+        },
+        {
+          "x": 19,
+          "z": 15
+        },
+        {
+          "x": 19,
+          "z": 14.75
+        },
+        {
+          "x": 19,
+          "z": 14.5
+        },
+        {
+          "x": 19,
+          "z": 14.25
+        },
+        {
+          "x": 19,
+          "z": 14
+        },
+        {
+          "x": 19,
+          "z": 13.75
+        },
+        {
+          "x": 19,
+          "z": 13.5
+        },
+        {
+          "x": 19,
+          "z": 13.25
+        },
+        {
+          "x": 19,
+          "z": 13
+        },
+        {
+          "x": 19,
+          "z": 12.75
+        },
+        {
+          "x": 19,
+          "z": 12.5
+        },
+        {
+          "x": 19,
+          "z": 12.25
+        },
+        {
+          "x": 19,
+          "z": 12
+        },
+        {
+          "x": 19,
+          "z": 11.75
+        },
+        {
+          "x": 19,
+          "z": 11.5
+        },
+        {
+          "x": 19,
+          "z": 11.25
+        },
+        {
+          "x": 19,
+          "z": 11
+        },
+        {
+          "x": 19,
+          "z": 10.75
+        },
+        {
+          "x": 19,
+          "z": 10.5
+        },
+        {
+          "x": 19,
+          "z": 10.25
+        },
+        {
+          "x": 19,
+          "z": 10
+        },
+        {
+          "x": 19,
+          "z": 9.75
+        },
+        {
+          "x": 19,
+          "z": 9.5
+        },
+        {
+          "x": 19,
+          "z": 9.25
+        },
+        {
+          "x": 19,
+          "z": 9
+        },
+        {
+          "x": 19,
+          "z": 8.75
+        },
+        {
+          "x": 19,
+          "z": 8.5
+        },
+        {
+          "x": 19,
+          "z": 8.25
+        },
+        {
+          "x": 19,
+          "z": 8
+        },
+        {
+          "x": 19,
+          "z": 7.75
+        },
+        {
+          "x": 19,
+          "z": 7.5
+        },
+        {
+          "x": 19,
+          "z": 7.25
+        },
+        {
+          "x": 19,
+          "z": 7
+        },
+        {
+          "x": 19,
+          "z": 6.75
+        },
+        {
+          "x": 19,
+          "z": 6.5
+        },
+        {
+          "x": 19,
+          "z": 6.25
+        },
+        {
+          "x": 19,
+          "z": 6
+        },
+        {
+          "x": 19,
+          "z": 5.75
+        },
+        {
+          "x": 19,
+          "z": 5.5
+        },
+        {
+          "x": 19,
+          "z": 5.25
+        },
+        {
+          "x": 19,
+          "z": 5
+        },
+        {
+          "x": 19,
+          "z": 4.75
+        },
+        {
+          "x": 19,
+          "z": 4.5
+        },
+        {
+          "x": 19,
+          "z": 4.25
+        },
+        {
+          "x": 19,
+          "z": 4
+        },
+        {
+          "x": 19,
+          "z": 3.75
+        },
+        {
+          "x": 19,
+          "z": 3.5
+        },
+        {
+          "x": 19,
+          "z": 3.25
+        },
+        {
+          "x": 19,
+          "z": 3
+        },
+        {
+          "x": 19,
+          "z": 2.75
+        },
+        {
+          "x": 19,
+          "z": 2.5
+        },
+        {
+          "x": 19,
+          "z": 2.25
+        },
+        {
+          "x": 19,
+          "z": 2
+        },
+        {
+          "x": 19,
+          "z": 1.75
+        },
+        {
+          "x": 19,
+          "z": 1.5
+        },
+        {
+          "x": 19,
+          "z": 1.25
+        },
+        {
+          "x": 19,
+          "z": 1
+        },
+        {
+          "x": 18.75,
+          "z": 1
+        },
+        {
+          "x": 18.5,
+          "z": 1
+        },
+        {
+          "x": 18.25,
+          "z": 1
+        },
+        {
+          "x": 18,
+          "z": 1
+        },
+        {
+          "x": 17.75,
+          "z": 1
+        },
+        {
+          "x": 17.5,
+          "z": 1
+        },
+        {
+          "x": 17.25,
+          "z": 1
+        },
+        {
+          "x": 17,
+          "z": 1
+        },
+        {
+          "x": 16.75,
+          "z": 1
+        },
+        {
+          "x": 16.5,
+          "z": 1
+        },
+        {
+          "x": 16.25,
+          "z": 1
+        },
+        {
+          "x": 16,
+          "z": 1
+        },
+        {
+          "x": 15.75,
+          "z": 1
+        },
+        {
+          "x": 15.5,
+          "z": 1
+        },
+        {
+          "x": 15.25,
+          "z": 1
+        },
+        {
+          "x": 15,
+          "z": 1
+        },
+        {
+          "x": 14.75,
+          "z": 1
+        },
+        {
+          "x": 14.5,
+          "z": 1
+        },
+        {
+          "x": 14.25,
+          "z": 1
+        },
+        {
+          "x": 14,
+          "z": 1
+        },
+        {
+          "x": 13.75,
+          "z": 1
+        },
+        {
+          "x": 13.5,
+          "z": 1
+        },
+        {
+          "x": 13.25,
+          "z": 1
+        },
+        {
+          "x": 13,
+          "z": 1
+        },
+        {
+          "x": 12.75,
+          "z": 1
+        },
+        {
+          "x": 12.5,
+          "z": 1
+        },
+        {
+          "x": 12.25,
+          "z": 1
+        },
+        {
+          "x": 12,
+          "z": 1
+        },
+        {
+          "x": 11.75,
+          "z": 1
+        },
+        {
+          "x": 11.5,
+          "z": 1
+        },
+        {
+          "x": 11.25,
+          "z": 1
+        },
+        {
+          "x": 11,
+          "z": 1
+        },
+        {
+          "x": 10.75,
+          "z": 1
+        },
+        {
+          "x": 10.5,
+          "z": 1
+        },
+        {
+          "x": 10.25,
+          "z": 1
+        },
+        {
+          "x": 10,
+          "z": 1
+        },
+        {
+          "x": 9.75,
+          "z": 1
+        },
+        {
+          "x": 9.5,
+          "z": 1
+        },
+        {
+          "x": 9.25,
+          "z": 1
+        },
+        {
+          "x": 9,
+          "z": 1
+        },
+        {
+          "x": 8.75,
+          "z": 1
+        },
+        {
+          "x": 8.5,
+          "z": 1
+        },
+        {
+          "x": 8.25,
+          "z": 1
+        },
+        {
+          "x": 8,
+          "z": 1
+        },
+        {
+          "x": 7.75,
+          "z": 1
+        },
+        {
+          "x": 7.5,
+          "z": 1
+        },
+        {
+          "x": 7.25,
+          "z": 1
+        },
+        {
+          "x": 7,
+          "z": 1
+        },
+        {
+          "x": 6.75,
+          "z": 1
+        },
+        {
+          "x": 6.5,
+          "z": 1
+        },
+        {
+          "x": 6.25,
+          "z": 1
+        },
+        {
+          "x": 6,
+          "z": 1
+        },
+        {
+          "x": 5.75,
+          "z": 1
+        },
+        {
+          "x": 5.5,
+          "z": 1
+        },
+        {
+          "x": 5.25,
+          "z": 1
+        },
+        {
+          "x": 5,
+          "z": 1
+        },
+        {
+          "x": 4.75,
+          "z": 1
+        },
+        {
+          "x": 4.5,
+          "z": 1
+        },
+        {
+          "x": 4.25,
+          "z": 1
+        },
+        {
+          "x": 4,
+          "z": 1
+        },
+        {
+          "x": 3.75,
+          "z": 1
+        },
+        {
+          "x": 3.5,
+          "z": 1
+        },
+        {
+          "x": 3.25,
+          "z": 1
+        },
+        {
+          "x": 3,
+          "z": 1
+        },
+        {
+          "x": 2.75,
+          "z": 1
+        },
+        {
+          "x": 2.5,
+          "z": 1
+        },
+        {
+          "x": 2.25,
+          "z": 1
+        },
+        {
+          "x": 2,
+          "z": 1
+        },
+        {
+          "x": 1.75,
+          "z": 1
+        },
+        {
+          "x": 1.5,
+          "z": 1
+        },
+        {
+          "x": 1.25,
+          "z": 1
+        },
+        {
+          "x": 1,
+          "z": 1
+        }
+      ],
+      "area": -128.375
+    },
+    {
+      "case": "s1_cs0.25_e0.1",
+      "name": "simplified-region-1",
+      "layer": "final-contour",
+      "points": [
+        {
+          "x": 1,
+          "z": 1
+        },
+        {
+          "x": 1,
+          "z": 5
+        },
+        {
+          "x": 14.25,
+          "z": 5
+        },
+        {
+          "x": 14.25,
+          "z": 5.25
+        },
+        {
+          "x": 14.5,
+          "z": 5.25
+        },
+        {
+          "x": 14.5,
+          "z": 5.5
+        },
+        {
+          "x": 14.75,
+          "z": 5.5
+        },
+        {
+          "x": 14.75,
+          "z": 5.75
+        },
+        {
+          "x": 15,
+          "z": 5.75
+        },
+        {
+          "x": 15,
+          "z": 19
+        },
+        {
+          "x": 19,
+          "z": 19
+        },
+        {
+          "x": 19,
+          "z": 1
+        }
+      ],
+      "area": -128.375
+    },
+    {
+      "case": "s1_cs0.25_e0.1",
+      "name": "poly-0",
+      "layer": "final",
+      "points": [
+        {
+          "x": 14.25,
+          "z": 5
+        },
+        {
+          "x": 14.25,
+          "z": 5.25
+        },
+        {
+          "x": 14.5,
+          "z": 5.25
+        },
+        {
+          "x": 19,
+          "z": 1
+        }
+      ],
+      "area": -1.125
+    },
+    {
+      "case": "s1_cs0.25_e0.1",
+      "name": "poly-1",
+      "layer": "final",
+      "points": [
+        {
+          "x": 14.5,
+          "z": 5.25
+        },
+        {
+          "x": 14.5,
+          "z": 5.5
+        },
+        {
+          "x": 14.75,
+          "z": 5.5
+        },
+        {
+          "x": 19,
+          "z": 1
+        }
+      ],
+      "area": -1.125
+    },
+    {
+      "case": "s1_cs0.25_e0.1",
+      "name": "poly-2",
+      "layer": "final",
+      "points": [
+        {
+          "x": 14.75,
+          "z": 5.5
+        },
+        {
+          "x": 14.75,
+          "z": 5.75
+        },
+        {
+          "x": 15,
+          "z": 5.75
+        },
+        {
+          "x": 19,
+          "z": 1
+        }
+      ],
+      "area": -1.125
+    },
+    {
+      "case": "s1_cs0.25_e0.1",
+      "name": "poly-3",
+      "layer": "final",
+      "points": [
+        {
+          "x": 1,
+          "z": 1
+        },
+        {
+          "x": 1,
+          "z": 5
+        },
+        {
+          "x": 14.25,
+          "z": 5
+        },
+        {
+          "x": 19,
+          "z": 1
+        }
+      ],
+      "area": -62.5
+    },
+    {
+      "case": "s1_cs0.25_e0.1",
+      "name": "poly-4",
+      "layer": "final",
+      "points": [
+        {
+          "x": 19,
+          "z": 19
+        },
+        {
+          "x": 19,
+          "z": 1
+        },
+        {
+          "x": 15,
+          "z": 5.75
+        },
+        {
+          "x": 15,
+          "z": 19
+        }
+      ],
+      "area": -62.5
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+scale=0.5  cs=0.5  reqErr=0.1 cellErr=0.2    ok=true finalMargin=   +0.368 discreteMargin=   +0.368 cov=  1.5% route=false verts=  6 polys=  2 ms=    12.6
+scale=0.5  cs=0.25 reqErr=0.1 cellErr=0.4    ok=true finalMargin=   -0.043 discreteMargin=   -0.043 cov= 30.1% route=true  verts= 12 polys=  5 ms=    22.3
+scale=1    cs=0.5  reqErr=0.1 cellErr=0.2    ok=true finalMargin=   +0.368 discreteMargin=   +0.368 cov= 46.0% route=true  verts= 10 polys=  4 ms=   148.3
+scale=1    cs=0.25 reqErr=0.1 cellErr=0.4    ok=true finalMargin=   -0.043 discreteMargin=   -0.043 cov= 62.9% route=true  verts= 12 polys=  5 ms=   209.1
+wrote /workspace/audit-out/world-cap01-default

@@ -1,0 +1,34 @@
+scale=0.25 cs=0.5  err=0.2 ok=true finalMargin=     NaN discreteMargin=     NaN verts=  0 polys=  0 ms=     0.1
+scale=0.25 cs=0.5  err=1.3 ok=true finalMargin=     NaN discreteMargin=     NaN verts=  0 polys=  0 ms=     0.0
+scale=0.25 cs=0.5  err=3   ok=true finalMargin=     NaN discreteMargin=     NaN verts=  0 polys=  0 ms=     0.0
+scale=0.25 cs=0.5  err=6   ok=true finalMargin=     NaN discreteMargin=     NaN verts=  0 polys=  0 ms=     0.0
+scale=0.25 cs=0.25 err=0.2 ok=true finalMargin=     NaN discreteMargin=     NaN verts=  0 polys=  0 ms=     0.1
+scale=0.25 cs=0.25 err=1.3 ok=true finalMargin=     NaN discreteMargin=     NaN verts=  0 polys=  0 ms=     0.0
+scale=0.25 cs=0.25 err=3   ok=true finalMargin=     NaN discreteMargin=     NaN verts=  0 polys=  0 ms=     0.0
+scale=0.25 cs=0.25 err=6   ok=true finalMargin=     NaN discreteMargin=     NaN verts=  0 polys=  0 ms=     0.0
+scale=0.5  cs=0.5  err=0.2 ok=true finalMargin=   0.368 discreteMargin=   0.368 verts=  6 polys=  2 ms=     0.3
+scale=0.5  cs=0.5  err=1.3 ok=true finalMargin=   0.664 discreteMargin=   0.368 verts=  3 polys=  1 ms=     0.3
+scale=0.5  cs=0.5  err=3   ok=true finalMargin=     NaN discreteMargin=     NaN verts=  0 polys=  0 ms=     0.1
+scale=0.5  cs=0.5  err=6   ok=true finalMargin=     NaN discreteMargin=     NaN verts=  0 polys=  0 ms=     0.1
+scale=0.5  cs=0.25 err=0.2 ok=true finalMargin=  -0.043 discreteMargin=  -0.043 verts= 12 polys=  5 ms=    11.3
+scale=0.5  cs=0.25 err=1.3 ok=true finalMargin=   0.134 discreteMargin=  -0.043 verts=  7 polys=  3 ms=    11.2
+scale=0.5  cs=0.25 err=3   ok=true finalMargin=  -0.395 discreteMargin=  -0.043 verts=  6 polys=  2 ms=    11.6
+scale=0.5  cs=0.25 err=6   ok=true finalMargin=  -0.265 discreteMargin=  -0.043 verts=  4 polys=  2 ms=    10.5
+scale=1    cs=0.5  err=0.2 ok=true finalMargin=   0.368 discreteMargin=   0.368 verts= 10 polys=  4 ms=    49.0
+scale=1    cs=0.5  err=1.3 ok=true finalMargin=   0.664 discreteMargin=   0.368 verts=  7 polys=  3 ms=    49.3
+scale=1    cs=0.5  err=3   ok=true finalMargin=  -0.144 discreteMargin=   0.368 verts=  6 polys=  2 ms=    49.3
+scale=1    cs=0.5  err=6   ok=true finalMargin=   0.143 discreteMargin=   0.368 verts=  4 polys=  2 ms=    45.3
+scale=1    cs=0.25 err=0.2 ok=true finalMargin=  -0.043 discreteMargin=  -0.043 verts= 12 polys=  5 ms=    91.8
+scale=1    cs=0.25 err=1.3 ok=true finalMargin=   0.134 discreteMargin=  -0.043 verts=  7 polys=  3 ms=    92.5
+scale=1    cs=0.25 err=3   ok=true finalMargin=  -0.447 discreteMargin=  -0.043 verts=  6 polys=  2 ms=    93.1
+scale=1    cs=0.25 err=6   ok=true finalMargin=  -0.447 discreteMargin=  -0.043 verts=  6 polys=  2 ms=   105.3
+scale=2    cs=0.5  err=0.2 ok=true finalMargin=   0.368 discreteMargin=   0.368 verts= 10 polys=  4 ms=   409.3
+scale=2    cs=0.5  err=1.3 ok=true finalMargin=   0.664 discreteMargin=   0.368 verts=  7 polys=  3 ms=   405.5
+scale=2    cs=0.5  err=3   ok=true finalMargin=  -0.197 discreteMargin=   0.368 verts=  6 polys=  2 ms=   397.8
+scale=2    cs=0.5  err=6   ok=true finalMargin=  -0.197 discreteMargin=   0.368 verts=  6 polys=  2 ms=   399.9
+scale=2    cs=0.25 err=0.2 ok=true finalMargin=  -0.043 discreteMargin=  -0.043 verts= 12 polys=  5 ms=   752.7
+scale=2    cs=0.25 err=1.3 ok=true finalMargin=   0.134 discreteMargin=  -0.043 verts=  7 polys=  3 ms=   731.9
+scale=2    cs=0.25 err=3   ok=true finalMargin=  -0.473 discreteMargin=  -0.043 verts=  6 polys=  2 ms=   720.4
+scale=2    cs=0.25 err=6   ok=true finalMargin=  -0.473 discreteMargin=  -0.043 verts=  6 polys=  2 ms=   719.4
+json: unsupported value: NaN
+exit status 1
