@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" role="img" aria-labelledby="title desc">
+  <title id="title">5×3 网格中便宜绕行与可见直达对比</title>
+  <desc id="desc">起点 S=(5,0,15)，终点 G=(45,0,15)。中间一行 x=10 到40 的三格代价为10，其余代价为1。绿色为保留底部安全走廊的局部平滑路径，红色虚线为可见直达，蓝色虚线为对称上绕，灰色点线为网格中线回退。</desc>
+  <rect width="900" height="570" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="700" fill="#0f172a">5×3 网格：可见直达不一定值得走</text>
+
+  <g font-family="Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+    <rect x="100" y="80" width="650" height="390" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <rect x="230" y="210" width="390" height="130" fill="#fee2e2"/>
+
+    <line x1="230" y1="80" x2="230" y2="470" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="360" y1="80" x2="360" y2="470" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="490" y1="80" x2="490" y2="470" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="620" y1="80" x2="620" y2="470" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="100" y1="210" x2="750" y2="210" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="100" y1="340" x2="750" y2="340" stroke="#94a3b8" stroke-width="1.5"/>
+
+    <polyline points="165,275 165,405 685,405 685,275" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <polyline points="165,275 230,210 620,210 685,275" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-dasharray="9 7" stroke-linejoin="round" stroke-linecap="round" opacity="0.78"/>
+    <line x1="165" y1="275" x2="685" y2="275" stroke="#dc2626" stroke-width="4" stroke-dasharray="14 9" stroke-linecap="round"/>
+    <polyline points="165,275 230,340 620,340 685,275" fill="none" stroke="#15803d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <circle cx="165" cy="275" r="8" fill="#111827" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="685" cy="275" r="8" fill="#111827" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="230" cy="340" r="5.5" fill="#15803d" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="620" cy="340" r="5.5" fill="#15803d" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="230" cy="210" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="620" cy="210" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+
+    <text x="148" y="260" text-anchor="end" font-size="17" font-weight="700" fill="#111827">S (5,15)</text>
+    <text x="702" y="260" text-anchor="start" font-size="17" font-weight="700" fill="#111827">G (45,15)</text>
+    <text x="218" y="365" text-anchor="end" font-size="13" font-weight="700" fill="#166534">(10,10)</text>
+    <text x="632" y="365" text-anchor="start" font-size="13" font-weight="700" fill="#166534">(40,10)</text>
+
+    <text x="165" y="145" text-anchor="middle" font-size="15" fill="#64748b">c=1</text>
+    <text x="295" y="145" text-anchor="middle" font-size="15" fill="#64748b">c=1</text>
+    <text x="425" y="145" text-anchor="middle" font-size="15" fill="#64748b">c=1</text>
+    <text x="555" y="145" text-anchor="middle" font-size="15" fill="#64748b">c=1</text>
+    <text x="685" y="145" text-anchor="middle" font-size="15" fill="#64748b">c=1</text>
+
+    <text x="165" y="318" text-anchor="middle" font-size="14" fill="#64748b">c=1</text>
+    <text x="295" y="240" text-anchor="middle" font-size="18" font-weight="700" fill="#b91c1c">c=10</text>
+    <text x="425" y="240" text-anchor="middle" font-size="18" font-weight="700" fill="#b91c1c">c=10</text>
+    <text x="555" y="240" text-anchor="middle" font-size="18" font-weight="700" fill="#b91c1c">c=10</text>
+    <text x="685" y="318" text-anchor="middle" font-size="14" fill="#64748b">c=1</text>
+
+    <text x="165" y="365" text-anchor="middle" font-size="14" fill="#64748b">c=1</text>
+    <text x="295" y="365" text-anchor="middle" font-size="14" fill="#64748b">c=1</text>
+    <text x="425" y="365" text-anchor="middle" font-size="14" fill="#64748b">c=1</text>
+    <text x="555" y="365" text-anchor="middle" font-size="14" fill="#64748b">c=1</text>
+    <text x="685" y="365" text-anchor="middle" font-size="14" fill="#64748b">c=1</text>
+
+    <g font-size="14" fill="#475569">
+      <text x="100" y="492" text-anchor="middle">0</text>
+      <text x="230" y="492" text-anchor="middle">10</text>
+      <text x="360" y="492" text-anchor="middle">20</text>
+      <text x="490" y="492" text-anchor="middle">30</text>
+      <text x="620" y="492" text-anchor="middle">40</text>
+      <text x="750" y="492" text-anchor="middle">50</text>
+      <text x="84" y="475" text-anchor="end">0</text>
+      <text x="84" y="345" text-anchor="end">10</text>
+      <text x="84" y="215" text-anchor="end">20</text>
+      <text x="84" y="85" text-anchor="end">30</text>
+      <text x="775" y="492" font-weight="700">x</text>
+      <text x="72" y="72" font-weight="700">z</text>
+    </g>
+
+    <rect x="276" y="352" width="298" height="25" rx="5" fill="#ffffff" opacity="0.92"/>
+    <text x="425" y="370" text-anchor="middle" font-size="15" font-weight="700" fill="#166534">局部平滑：L=J=44.142，2 个拐点</text>
+    <rect x="337" y="287" width="176" height="25" rx="5" fill="#ffffff" opacity="0.92"/>
+    <text x="425" y="305" text-anchor="middle" font-size="15" font-weight="700" fill="#b91c1c">直达：L=40，J=310</text>
+    <text x="425" y="198" text-anchor="middle" font-size="14" font-weight="700" fill="#1d4ed8">对称上绕：L=J=44.142</text>
+    <text x="425" y="433" text-anchor="middle" font-size="14" font-weight="700" fill="#475569">网格中线回退：L=J=60</text>
+  </g>
+
+  <text x="450" y="525" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#0f172a">绿线与蓝线只使用 c=1 格子；红线几何上完全可见且可通行，但 30 个单位距离按 c=10 计费。</text>
+  <text x="450" y="552" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#475569">代价 J = ∫ c ds；距离 L = ∫ ds。边界按安全侧计代价时，角点路线达到本图安全绕行下界。</text>
+</svg>

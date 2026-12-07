@@ -1,0 +1,12 @@
+grid = 5 columns x 3 rows; cell = 10 x 10; y=0
+S=(5,0,15), G=(45,0,15); D=([10,40] x [10,20]), c_D=10; outside c=1
+J_safe_corner = 30 + 2*sqrt(50) = 44.142135624
+direct S-G: L=40; high-cost length=30; low-cost length=10; J=310
+direct_J / safe_J = 7.022769; safe saving vs direct = 85.760601%
+grid center bottom fallback: (5,15)->(5,5)->(45,5)->(45,15), L=J=60, turns=2
+safe offset delta=0.1: L=J=44.344963768, extra=0.202828144
+safe offset delta=0.25: L=J=44.659802259, extra=0.517666635
+safe offset delta=0.5: L=J=45.212670404, extra=1.070534780
+safe offset delta=1.0: L=J=46.422205102, extra=2.280069478
+one-chord top-left cut exhaustive grid best: (44.14213562373095, (0.0, 0.0))
+left-right crossing lower bound: 10*30 + 5 + 5 = 310

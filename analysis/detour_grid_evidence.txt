@@ -1,0 +1,33 @@
+=== RUN   TestZZGridEvidence
+GRID nearest start ref=15 idx=5 area=0 pt=(5.000000,0.000000,15.000000); goal ref=19 idx=9 area=0 pt=(45.000000,0.000000,15.000000)
+GRID FindPath count=7 status=0x73756363657373 path=[5 area0 ref15] -> [0 area0 ref10] -> [1 area0 ref11] -> [2 area0 ref12] -> [3 area0 ref13] -> [4 area0 ref14] -> [9 area0 ref19]
+GRID Detour graph-metric cost=54.142136
+GRID nodePos[0]=(5.000000,0.000000,15.000000)
+GRID nodePos[1]=(5.000000,0.000000,10.000000)
+GRID nodePos[2]=(10.000000,0.000000,5.000000)
+GRID nodePos[3]=(20.000000,0.000000,5.000000)
+GRID nodePos[4]=(30.000000,0.000000,5.000000)
+GRID nodePos[5]=(40.000000,0.000000,5.000000)
+GRID nodePos[6]=(45.000000,0.000000,10.000000)
+GRID Straight[0]=(5.000000,0.000000,15.000000) flags=0x01 refIdx=5 refArea=0
+GRID Straight[1]=(10.000000,0.000000,10.000000) flags=0x00 refIdx=1 refArea=0
+GRID Straight[2]=(40.000000,0.000000,10.000000) flags=0x00 refIdx=9 refArea=0
+GRID Straight[3]=(45.000000,0.000000,15.000000) flags=0x02 refIdx=0 refArea=0
+GRID Straight count=4 status=0x73756363657373 length=44.142136 directionChanges=2
+GRID Raycast direct status=0x73756363657373 t=3.4028235e+38 pathCost=310.000000 count=5 path=[5 area0] -> [6 area1] -> [7 area1] -> [8 area1] -> [9 area0]
+GRID sliced update status=0x73756363657373 done=15 inProgress=false
+GRID sliced chain[0] polyIdx=9 area=0 pos=(45.000000,0.000000,20.000000) cost=317.412445 total=317.412445 flags=0x06 pidx=1
+GRID sliced chain[1] polyIdx=5 area=0 pos=(5.000000,0.000000,15.000000) cost=0.000000 total=39.959999 flags=0x02 pidx=0
+GRID sliced finalize count=5 status=0x73756363657373 path=[5 area0 ref15] -> [6 area1 ref16] -> [7 area1 ref17] -> [8 area1 ref18] -> [9 area0 ref19]
+GRID sliced-default update status=0x73756363657373 done=15
+GRID sliced-default chain[0] polyIdx=9 area=0 pos=(40.000000,0.000000,15.000000) cost=57.071068 total=57.071068 flags=0x02 pidx=14
+GRID sliced-default chain[1] polyIdx=4 area=0 pos=(40.000000,0.000000,5.000000) cost=42.071068 total=53.240227 flags=0x02 pidx=11
+GRID sliced-default chain[2] polyIdx=3 area=0 pos=(30.000000,0.000000,5.000000) cost=32.071068 total=50.080795 flags=0x02 pidx=9
+GRID sliced-default chain[3] polyIdx=2 area=0 pos=(20.000000,0.000000,5.000000) cost=22.071068 total=48.969963 flags=0x02 pidx=7
+GRID sliced-default chain[4] polyIdx=1 area=0 pos=(15.000000,0.000000,10.000000) cost=15.000000 total=45.383400 flags=0x02 pidx=4
+GRID sliced-default chain[5] polyIdx=0 area=0 pos=(5.000000,0.000000,10.000000) cost=5.000000 total=45.270977 flags=0x02 pidx=1
+GRID sliced-default chain[6] polyIdx=5 area=0 pos=(5.000000,0.000000,15.000000) cost=0.000000 total=39.959999 flags=0x02 pidx=0
+GRID sliced-default finalize count=7 status=0x73756363657373 path=[5 area0] -> [0 area0] -> [1 area0] -> [2 area0] -> [3 area0] -> [4 area0] -> [9 area0]
+--- PASS: TestZZGridEvidence (0.00s)
+PASS
+ok  	github.com/arl/go-detour/detour	0.002s
