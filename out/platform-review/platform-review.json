@@ -1,0 +1,5245 @@
+{
+  "generated_at": "2026-12-07T11:04:48Z",
+  "parameters": {
+    "agent_height": 1.2,
+    "agent_max_climb": 1.8,
+    "agent_radius": 0,
+    "build_bounds": [
+      0,
+      0,
+      0,
+      16,
+      6,
+      8
+    ],
+    "contour_error_cells": 0.2,
+    "contour_error_meters_if_cell_units": 0.05,
+    "grid_cells_xz": [
+      64,
+      32
+    ],
+    "grid_height_y": 0.2,
+    "grid_width_xz": 0.25,
+    "max_edge_length_cells": 0,
+    "max_polygon_vertices": 6,
+    "max_slope_degrees": 45,
+    "merge_region_area": 0,
+    "min_region_area": 0,
+    "partition": "recast_monotone",
+    "triangulation": "each square split on XZ min-to-max diagonal into two upward triangles",
+    "walkable_climb_cells": 9,
+    "walkable_height_cells": 6
+  },
+  "automatic_extended_neighbor_layer": {
+    "full_chain": {
+      "name": "full_chain",
+      "variant": "full",
+      "filter_mode": "chain",
+      "contour_error_cell_units": 0.2,
+      "edge_max_len_cells": 0,
+      "present_layers": [
+        "L0",
+        "LH",
+        "M"
+      ],
+      "stage_counts": {
+        "after_ledge": 2730,
+        "after_low_hanging": 3072,
+        "after_low_height": 2730,
+        "raster_walkable_spans": 3072
+      },
+      "compact_spans": 2730,
+      "cells_with_multiple_spans": 900,
+      "max_region_id": 4,
+      "compact_connections": [
+        {
+          "from": "L0",
+          "to": "L0",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3480
+        },
+        {
+          "from": "LH",
+          "to": "LH",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3598
+        },
+        {
+          "from": "M",
+          "to": "M",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3480
+        }
+      ],
+      "regions": [
+        {
+          "id": 1,
+          "spans": 900,
+          "labels": {
+            "L0": 900
+          }
+        },
+        {
+          "id": 2,
+          "spans": 930,
+          "labels": {
+            "LH": 930
+          }
+        },
+        {
+          "id": 3,
+          "spans": 900,
+          "labels": {
+            "M": 900
+          }
+        }
+      ],
+      "contours": [
+        {
+          "index": 0,
+          "region": 1,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 120,
+          "vertices": [
+            {
+              "gx": 1,
+              "gy": 1,
+              "gz": 1,
+              "wx": 0.25,
+              "wy": 0.2,
+              "wz": 0.25,
+              "code": 0
+            },
+            {
+              "gx": 1,
+              "gy": 1,
+              "gz": 31,
+              "wx": 0.25,
+              "wy": 0.2,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 31,
+              "gy": 1,
+              "gz": 31,
+              "wx": 7.75,
+              "wy": 0.2,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 31,
+              "gy": 1,
+              "gz": 1,
+              "wx": 7.75,
+              "wy": 0.2,
+              "wz": 0.25,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0.25,
+            0.2,
+            0.25
+          ],
+          "max_world": [
+            7.75,
+            0.2,
+            7.75
+          ]
+        },
+        {
+          "index": 1,
+          "region": 2,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 122,
+          "vertices": [
+            {
+              "gx": 1,
+              "gy": 17,
+              "gz": 1,
+              "wx": 0.25,
+              "wy": 3.4,
+              "wz": 0.25,
+              "code": 0
+            },
+            {
+              "gx": 1,
+              "gy": 17,
+              "gz": 31,
+              "wx": 0.25,
+              "wy": 3.4,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 31,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 1,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 0.25,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0.25,
+            3.4,
+            0.25
+          ],
+          "max_world": [
+            8,
+            3.4,
+            7.75
+          ]
+        },
+        {
+          "index": 2,
+          "region": 3,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 120,
+          "vertices": [
+            {
+              "gx": 33,
+              "gy": 9,
+              "gz": 1,
+              "wx": 8.25,
+              "wy": 1.8000001,
+              "wz": 0.25,
+              "code": 0
+            },
+            {
+              "gx": 33,
+              "gy": 9,
+              "gz": 31,
+              "wx": 8.25,
+              "wy": 1.8000001,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 63,
+              "gy": 9,
+              "gz": 31,
+              "wx": 15.75,
+              "wy": 1.8000001,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 63,
+              "gy": 9,
+              "gz": 1,
+              "wx": 15.75,
+              "wy": 1.8000001,
+              "wz": 0.25,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            8.25,
+            1.8000001,
+            0.25
+          ],
+          "max_world": [
+            15.75,
+            1.8000001,
+            7.75
+          ]
+        }
+      ],
+      "detour_polygons": [
+        {
+          "index": 0,
+          "ref": 4,
+          "vert_count": 4,
+          "center": [
+            4,
+            0.2,
+            4
+          ],
+          "vertices_world": [
+            [
+              0.25,
+              0.2,
+              0.25
+            ],
+            [
+              0.25,
+              0.2,
+              7.75
+            ],
+            [
+              7.75,
+              0.2,
+              7.75
+            ],
+            [
+              7.75,
+              0.2,
+              0.25
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        },
+        {
+          "index": 1,
+          "ref": 5,
+          "vert_count": 4,
+          "center": [
+            4.125,
+            3.4,
+            4
+          ],
+          "vertices_world": [
+            [
+              0.25,
+              3.4,
+              0.25
+            ],
+            [
+              0.25,
+              3.4,
+              7.75
+            ],
+            [
+              8,
+              3.4,
+              7.75
+            ],
+            [
+              8,
+              3.4,
+              0.25
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        },
+        {
+          "index": 2,
+          "ref": 6,
+          "vert_count": 4,
+          "center": [
+            12,
+            1.8000001,
+            4
+          ],
+          "vertices_world": [
+            [
+              8.25,
+              1.8000001,
+              0.25
+            ],
+            [
+              8.25,
+              1.8000001,
+              7.75
+            ],
+            [
+              15.75,
+              1.8000001,
+              7.75
+            ],
+            [
+              15.75,
+              1.8000001,
+              0.25
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        }
+      ],
+      "nearest": {
+        "L0": {
+          "layer": "L0",
+          "ref": 4,
+          "poly_index": 0,
+          "nearest_point": [
+            4,
+            0.2,
+            4
+          ],
+          "status": 1073741824
+        },
+        "LH": {
+          "layer": "LH",
+          "ref": 5,
+          "poly_index": 1,
+          "nearest_point": [
+            4,
+            3.4,
+            4
+          ],
+          "status": 1073741824
+        },
+        "M": {
+          "layer": "M",
+          "ref": 6,
+          "poly_index": 2,
+          "nearest_point": [
+            12,
+            1.8000001,
+            4
+          ],
+          "status": 1073741824
+        }
+      },
+      "paths": [
+        {
+          "from": "L0",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            4
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "L0",
+          "to": "M",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            4
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "LH",
+          "to": "L0",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            5
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        },
+        {
+          "from": "LH",
+          "to": "M",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            5
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        },
+        {
+          "from": "M",
+          "to": "L0",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            6
+          ],
+          "path_poly_indices": [
+            2
+          ]
+        },
+        {
+          "from": "M",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            6
+          ],
+          "path_poly_indices": [
+            2
+          ]
+        }
+      ],
+      "contour_sensitivity": [
+        {
+          "max_error_in_cell_units": 0,
+          "equivalent_xz_meters": 0,
+          "contours": 3,
+          "simplified_vertices_total": 12,
+          "max_contour_vertices": 4
+        },
+        {
+          "max_error_in_cell_units": 0.2,
+          "equivalent_xz_meters": 0.05,
+          "contours": 3,
+          "simplified_vertices_total": 12,
+          "max_contour_vertices": 4
+        },
+        {
+          "max_error_in_cell_units": 0.8,
+          "equivalent_xz_meters": 0.2,
+          "contours": 3,
+          "simplified_vertices_total": 12,
+          "max_contour_vertices": 4
+        },
+        {
+          "max_error_in_cell_units": 2,
+          "equivalent_xz_meters": 0.5,
+          "contours": 3,
+          "simplified_vertices_total": 12,
+          "max_contour_vertices": 4
+        }
+      ],
+      "checks": {
+        "all_polygons_within_6_vertices": true,
+        "required_L0-\u003eM": false,
+        "required_LH-\u003eM": false,
+        "required_M-\u003eL0": false,
+        "required_M-\u003eLH": false
+      }
+    },
+    "full_no_clearance": {
+      "name": "full_no_clearance",
+      "variant": "full",
+      "filter_mode": "no_clearance",
+      "contour_error_cell_units": 0.2,
+      "edge_max_len_cells": 0,
+      "present_layers": [
+        "L0",
+        "LH",
+        "M"
+      ],
+      "stage_counts": {
+        "after_ledge": 2730,
+        "after_low_hanging": 3072,
+        "raster_walkable_spans": 3072
+      },
+      "compact_spans": 2730,
+      "cells_with_multiple_spans": 900,
+      "max_region_id": 4,
+      "compact_connections": [
+        {
+          "from": "M",
+          "to": "M",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3480
+        },
+        {
+          "from": "L0",
+          "to": "L0",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3480
+        },
+        {
+          "from": "LH",
+          "to": "LH",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3598
+        }
+      ],
+      "regions": [
+        {
+          "id": 1,
+          "spans": 900,
+          "labels": {
+            "L0": 900
+          }
+        },
+        {
+          "id": 2,
+          "spans": 930,
+          "labels": {
+            "LH": 930
+          }
+        },
+        {
+          "id": 3,
+          "spans": 900,
+          "labels": {
+            "M": 900
+          }
+        }
+      ],
+      "contours": [
+        {
+          "index": 0,
+          "region": 1,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 120,
+          "vertices": [
+            {
+              "gx": 1,
+              "gy": 1,
+              "gz": 1,
+              "wx": 0.25,
+              "wy": 0.2,
+              "wz": 0.25,
+              "code": 0
+            },
+            {
+              "gx": 1,
+              "gy": 1,
+              "gz": 31,
+              "wx": 0.25,
+              "wy": 0.2,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 31,
+              "gy": 1,
+              "gz": 31,
+              "wx": 7.75,
+              "wy": 0.2,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 31,
+              "gy": 1,
+              "gz": 1,
+              "wx": 7.75,
+              "wy": 0.2,
+              "wz": 0.25,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0.25,
+            0.2,
+            0.25
+          ],
+          "max_world": [
+            7.75,
+            0.2,
+            7.75
+          ]
+        },
+        {
+          "index": 1,
+          "region": 2,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 122,
+          "vertices": [
+            {
+              "gx": 1,
+              "gy": 17,
+              "gz": 1,
+              "wx": 0.25,
+              "wy": 3.4,
+              "wz": 0.25,
+              "code": 0
+            },
+            {
+              "gx": 1,
+              "gy": 17,
+              "gz": 31,
+              "wx": 0.25,
+              "wy": 3.4,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 31,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 1,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 0.25,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0.25,
+            3.4,
+            0.25
+          ],
+          "max_world": [
+            8,
+            3.4,
+            7.75
+          ]
+        },
+        {
+          "index": 2,
+          "region": 3,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 120,
+          "vertices": [
+            {
+              "gx": 33,
+              "gy": 9,
+              "gz": 1,
+              "wx": 8.25,
+              "wy": 1.8000001,
+              "wz": 0.25,
+              "code": 0
+            },
+            {
+              "gx": 33,
+              "gy": 9,
+              "gz": 31,
+              "wx": 8.25,
+              "wy": 1.8000001,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 63,
+              "gy": 9,
+              "gz": 31,
+              "wx": 15.75,
+              "wy": 1.8000001,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 63,
+              "gy": 9,
+              "gz": 1,
+              "wx": 15.75,
+              "wy": 1.8000001,
+              "wz": 0.25,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            8.25,
+            1.8000001,
+            0.25
+          ],
+          "max_world": [
+            15.75,
+            1.8000001,
+            7.75
+          ]
+        }
+      ],
+      "detour_polygons": [
+        {
+          "index": 0,
+          "ref": 4,
+          "vert_count": 4,
+          "center": [
+            4,
+            0.2,
+            4
+          ],
+          "vertices_world": [
+            [
+              0.25,
+              0.2,
+              0.25
+            ],
+            [
+              0.25,
+              0.2,
+              7.75
+            ],
+            [
+              7.75,
+              0.2,
+              7.75
+            ],
+            [
+              7.75,
+              0.2,
+              0.25
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        },
+        {
+          "index": 1,
+          "ref": 5,
+          "vert_count": 4,
+          "center": [
+            4.125,
+            3.4,
+            4
+          ],
+          "vertices_world": [
+            [
+              0.25,
+              3.4,
+              0.25
+            ],
+            [
+              0.25,
+              3.4,
+              7.75
+            ],
+            [
+              8,
+              3.4,
+              7.75
+            ],
+            [
+              8,
+              3.4,
+              0.25
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        },
+        {
+          "index": 2,
+          "ref": 6,
+          "vert_count": 4,
+          "center": [
+            12,
+            1.8000001,
+            4
+          ],
+          "vertices_world": [
+            [
+              8.25,
+              1.8000001,
+              0.25
+            ],
+            [
+              8.25,
+              1.8000001,
+              7.75
+            ],
+            [
+              15.75,
+              1.8000001,
+              7.75
+            ],
+            [
+              15.75,
+              1.8000001,
+              0.25
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        }
+      ],
+      "nearest": {
+        "L0": {
+          "layer": "L0",
+          "ref": 4,
+          "poly_index": 0,
+          "nearest_point": [
+            4,
+            0.2,
+            4
+          ],
+          "status": 1073741824
+        },
+        "LH": {
+          "layer": "LH",
+          "ref": 5,
+          "poly_index": 1,
+          "nearest_point": [
+            4,
+            3.4,
+            4
+          ],
+          "status": 1073741824
+        },
+        "M": {
+          "layer": "M",
+          "ref": 6,
+          "poly_index": 2,
+          "nearest_point": [
+            12,
+            1.8000001,
+            4
+          ],
+          "status": 1073741824
+        }
+      },
+      "paths": [
+        {
+          "from": "L0",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            4
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "L0",
+          "to": "M",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            4
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "LH",
+          "to": "L0",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            5
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        },
+        {
+          "from": "LH",
+          "to": "M",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            5
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        },
+        {
+          "from": "M",
+          "to": "L0",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            6
+          ],
+          "path_poly_indices": [
+            2
+          ]
+        },
+        {
+          "from": "M",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            6
+          ],
+          "path_poly_indices": [
+            2
+          ]
+        }
+      ],
+      "checks": {
+        "all_polygons_within_6_vertices": true,
+        "required_L0-\u003eM": false,
+        "required_LH-\u003eM": false,
+        "required_M-\u003eL0": false,
+        "required_M-\u003eLH": false
+      }
+    },
+    "full_no_ledge": {
+      "name": "full_no_ledge",
+      "variant": "full",
+      "filter_mode": "no_ledge",
+      "contour_error_cell_units": 0.2,
+      "edge_max_len_cells": 0,
+      "present_layers": [
+        "L0",
+        "LH",
+        "M"
+      ],
+      "stage_counts": {
+        "after_low_hanging": 3072,
+        "after_low_height": 3072,
+        "raster_walkable_spans": 3072
+      },
+      "compact_spans": 3072,
+      "cells_with_multiple_spans": 1024,
+      "max_region_id": 3,
+      "compact_connections": [
+        {
+          "from": "LH",
+          "to": "M",
+          "dy_grid_cells": -8,
+          "dy_world": -1.6,
+          "directed_span_directions": 32
+        },
+        {
+          "from": "M",
+          "to": "L0",
+          "dy_grid_cells": -8,
+          "dy_world": -1.6,
+          "directed_span_directions": 32
+        },
+        {
+          "from": "M",
+          "to": "M",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3968
+        },
+        {
+          "from": "L0",
+          "to": "L0",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3968
+        },
+        {
+          "from": "LH",
+          "to": "LH",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3968
+        },
+        {
+          "from": "L0",
+          "to": "M",
+          "dy_grid_cells": 8,
+          "dy_world": 1.6,
+          "directed_span_directions": 32
+        }
+      ],
+      "regions": [
+        {
+          "id": 1,
+          "spans": 2048,
+          "labels": {
+            "L0": 1024,
+            "M": 1024
+          }
+        },
+        {
+          "id": 2,
+          "spans": 1024,
+          "labels": {
+            "LH": 1024
+          }
+        }
+      ],
+      "contours": [
+        {
+          "index": 0,
+          "region": 1,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 192,
+          "vertices": [
+            {
+              "gx": 0,
+              "gy": 1,
+              "gz": 0,
+              "wx": 0,
+              "wy": 0.2,
+              "wz": 0,
+              "code": 0
+            },
+            {
+              "gx": 0,
+              "gy": 1,
+              "gz": 32,
+              "wx": 0,
+              "wy": 0.2,
+              "wz": 8,
+              "code": 0
+            },
+            {
+              "gx": 64,
+              "gy": 9,
+              "gz": 32,
+              "wx": 16,
+              "wy": 1.8000001,
+              "wz": 8,
+              "code": 0
+            },
+            {
+              "gx": 64,
+              "gy": 9,
+              "gz": 0,
+              "wx": 16,
+              "wy": 1.8000001,
+              "wz": 0,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0,
+            0.2,
+            0
+          ],
+          "max_world": [
+            16,
+            1.8000001,
+            8
+          ]
+        },
+        {
+          "index": 1,
+          "region": 2,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 128,
+          "vertices": [
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 32,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 8,
+              "code": 1
+            },
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 0,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 0,
+              "code": 0
+            },
+            {
+              "gx": 0,
+              "gy": 17,
+              "gz": 0,
+              "wx": 0,
+              "wy": 3.4,
+              "wz": 0,
+              "code": 0
+            },
+            {
+              "gx": 0,
+              "gy": 17,
+              "gz": 32,
+              "wx": 0,
+              "wy": 3.4,
+              "wz": 8,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0,
+            3.4,
+            0
+          ],
+          "max_world": [
+            8,
+            3.4,
+            8
+          ]
+        }
+      ],
+      "detour_polygons": [
+        {
+          "index": 0,
+          "ref": 2,
+          "vert_count": 4,
+          "center": [
+            8,
+            1,
+            4
+          ],
+          "vertices_world": [
+            [
+              0,
+              0.2,
+              0
+            ],
+            [
+              0,
+              0.2,
+              8
+            ],
+            [
+              16,
+              1.8000001,
+              8
+            ],
+            [
+              16,
+              1.8000001,
+              0
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        },
+        {
+          "index": 1,
+          "ref": 3,
+          "vert_count": 4,
+          "center": [
+            4,
+            3.4,
+            4
+          ],
+          "vertices_world": [
+            [
+              8,
+              3.4,
+              8
+            ],
+            [
+              8,
+              3.4,
+              0
+            ],
+            [
+              0,
+              3.4,
+              0
+            ],
+            [
+              0,
+              3.4,
+              8
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        }
+      ],
+      "nearest": {
+        "L0": {
+          "layer": "L0",
+          "ref": 2,
+          "poly_index": 0,
+          "nearest_point": [
+            4,
+            0.30644792,
+            4
+          ],
+          "status": 1073741824
+        },
+        "LH": {
+          "layer": "LH",
+          "ref": 3,
+          "poly_index": 1,
+          "nearest_point": [
+            4,
+            3.3999999,
+            4
+          ],
+          "status": 1073741824
+        },
+        "M": {
+          "layer": "M",
+          "ref": 2,
+          "poly_index": 0,
+          "nearest_point": [
+            12,
+            1.9142867,
+            4
+          ],
+          "status": 1073741824
+        }
+      },
+      "paths": [
+        {
+          "from": "L0",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "L0",
+          "to": "M",
+          "reached_target_ref": true,
+          "success_without_partial": true,
+          "path_poly_count": 1,
+          "status": 1073741824,
+          "partial_result": false,
+          "last_ref_is_target": true,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "LH",
+          "to": "L0",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            3
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        },
+        {
+          "from": "LH",
+          "to": "M",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            3
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        },
+        {
+          "from": "M",
+          "to": "L0",
+          "reached_target_ref": true,
+          "success_without_partial": true,
+          "path_poly_count": 1,
+          "status": 1073741824,
+          "partial_result": false,
+          "last_ref_is_target": true,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "M",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        }
+      ],
+      "checks": {
+        "all_polygons_within_6_vertices": true,
+        "required_L0-\u003eM": true,
+        "required_LH-\u003eM": false,
+        "required_M-\u003eL0": true,
+        "required_M-\u003eLH": false
+      }
+    },
+    "full_no_safety": {
+      "name": "full_no_safety",
+      "variant": "full",
+      "filter_mode": "no_safety",
+      "contour_error_cell_units": 0.2,
+      "edge_max_len_cells": 0,
+      "present_layers": [
+        "L0",
+        "LH",
+        "M"
+      ],
+      "stage_counts": {
+        "after_low_hanging": 3072,
+        "raster_walkable_spans": 3072
+      },
+      "compact_spans": 3072,
+      "cells_with_multiple_spans": 1024,
+      "max_region_id": 3,
+      "compact_connections": [
+        {
+          "from": "LH",
+          "to": "M",
+          "dy_grid_cells": -8,
+          "dy_world": -1.6,
+          "directed_span_directions": 32
+        },
+        {
+          "from": "M",
+          "to": "L0",
+          "dy_grid_cells": -8,
+          "dy_world": -1.6,
+          "directed_span_directions": 32
+        },
+        {
+          "from": "M",
+          "to": "M",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3968
+        },
+        {
+          "from": "L0",
+          "to": "L0",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3968
+        },
+        {
+          "from": "LH",
+          "to": "LH",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3968
+        },
+        {
+          "from": "L0",
+          "to": "M",
+          "dy_grid_cells": 8,
+          "dy_world": 1.6,
+          "directed_span_directions": 32
+        }
+      ],
+      "regions": [
+        {
+          "id": 1,
+          "spans": 2048,
+          "labels": {
+            "L0": 1024,
+            "M": 1024
+          }
+        },
+        {
+          "id": 2,
+          "spans": 1024,
+          "labels": {
+            "LH": 1024
+          }
+        }
+      ],
+      "contours": [
+        {
+          "index": 0,
+          "region": 1,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 192,
+          "vertices": [
+            {
+              "gx": 0,
+              "gy": 1,
+              "gz": 0,
+              "wx": 0,
+              "wy": 0.2,
+              "wz": 0,
+              "code": 0
+            },
+            {
+              "gx": 0,
+              "gy": 1,
+              "gz": 32,
+              "wx": 0,
+              "wy": 0.2,
+              "wz": 8,
+              "code": 0
+            },
+            {
+              "gx": 64,
+              "gy": 9,
+              "gz": 32,
+              "wx": 16,
+              "wy": 1.8000001,
+              "wz": 8,
+              "code": 0
+            },
+            {
+              "gx": 64,
+              "gy": 9,
+              "gz": 0,
+              "wx": 16,
+              "wy": 1.8000001,
+              "wz": 0,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0,
+            0.2,
+            0
+          ],
+          "max_world": [
+            16,
+            1.8000001,
+            8
+          ]
+        },
+        {
+          "index": 1,
+          "region": 2,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 128,
+          "vertices": [
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 32,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 8,
+              "code": 1
+            },
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 0,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 0,
+              "code": 0
+            },
+            {
+              "gx": 0,
+              "gy": 17,
+              "gz": 0,
+              "wx": 0,
+              "wy": 3.4,
+              "wz": 0,
+              "code": 0
+            },
+            {
+              "gx": 0,
+              "gy": 17,
+              "gz": 32,
+              "wx": 0,
+              "wy": 3.4,
+              "wz": 8,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0,
+            3.4,
+            0
+          ],
+          "max_world": [
+            8,
+            3.4,
+            8
+          ]
+        }
+      ],
+      "detour_polygons": [
+        {
+          "index": 0,
+          "ref": 2,
+          "vert_count": 4,
+          "center": [
+            8,
+            1,
+            4
+          ],
+          "vertices_world": [
+            [
+              0,
+              0.2,
+              0
+            ],
+            [
+              0,
+              0.2,
+              8
+            ],
+            [
+              16,
+              1.8000001,
+              8
+            ],
+            [
+              16,
+              1.8000001,
+              0
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        },
+        {
+          "index": 1,
+          "ref": 3,
+          "vert_count": 4,
+          "center": [
+            4,
+            3.4,
+            4
+          ],
+          "vertices_world": [
+            [
+              8,
+              3.4,
+              8
+            ],
+            [
+              8,
+              3.4,
+              0
+            ],
+            [
+              0,
+              3.4,
+              0
+            ],
+            [
+              0,
+              3.4,
+              8
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        }
+      ],
+      "nearest": {
+        "L0": {
+          "layer": "L0",
+          "ref": 2,
+          "poly_index": 0,
+          "nearest_point": [
+            4,
+            0.30644792,
+            4
+          ],
+          "status": 1073741824
+        },
+        "LH": {
+          "layer": "LH",
+          "ref": 3,
+          "poly_index": 1,
+          "nearest_point": [
+            4,
+            3.3999999,
+            4
+          ],
+          "status": 1073741824
+        },
+        "M": {
+          "layer": "M",
+          "ref": 2,
+          "poly_index": 0,
+          "nearest_point": [
+            12,
+            1.9142867,
+            4
+          ],
+          "status": 1073741824
+        }
+      },
+      "paths": [
+        {
+          "from": "L0",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "L0",
+          "to": "M",
+          "reached_target_ref": true,
+          "success_without_partial": true,
+          "path_poly_count": 1,
+          "status": 1073741824,
+          "partial_result": false,
+          "last_ref_is_target": true,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "LH",
+          "to": "L0",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            3
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        },
+        {
+          "from": "LH",
+          "to": "M",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            3
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        },
+        {
+          "from": "M",
+          "to": "L0",
+          "reached_target_ref": true,
+          "success_without_partial": true,
+          "path_poly_count": 1,
+          "status": 1073741824,
+          "partial_result": false,
+          "last_ref_is_target": true,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "M",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        }
+      ],
+      "checks": {
+        "all_polygons_within_6_vertices": true,
+        "required_L0-\u003eM": true,
+        "required_LH-\u003eM": false,
+        "required_M-\u003eL0": true,
+        "required_M-\u003eLH": false
+      }
+    },
+    "full_none": {
+      "name": "full_none",
+      "variant": "full",
+      "filter_mode": "none",
+      "contour_error_cell_units": 0.2,
+      "edge_max_len_cells": 0,
+      "present_layers": [
+        "L0",
+        "LH",
+        "M"
+      ],
+      "stage_counts": {
+        "raster_walkable_spans": 3072
+      },
+      "compact_spans": 3072,
+      "cells_with_multiple_spans": 1024,
+      "max_region_id": 3,
+      "compact_connections": [
+        {
+          "from": "LH",
+          "to": "M",
+          "dy_grid_cells": -8,
+          "dy_world": -1.6,
+          "directed_span_directions": 32
+        },
+        {
+          "from": "M",
+          "to": "L0",
+          "dy_grid_cells": -8,
+          "dy_world": -1.6,
+          "directed_span_directions": 32
+        },
+        {
+          "from": "M",
+          "to": "M",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3968
+        },
+        {
+          "from": "L0",
+          "to": "L0",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3968
+        },
+        {
+          "from": "LH",
+          "to": "LH",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3968
+        },
+        {
+          "from": "L0",
+          "to": "M",
+          "dy_grid_cells": 8,
+          "dy_world": 1.6,
+          "directed_span_directions": 32
+        }
+      ],
+      "regions": [
+        {
+          "id": 1,
+          "spans": 2048,
+          "labels": {
+            "L0": 1024,
+            "M": 1024
+          }
+        },
+        {
+          "id": 2,
+          "spans": 1024,
+          "labels": {
+            "LH": 1024
+          }
+        }
+      ],
+      "contours": [
+        {
+          "index": 0,
+          "region": 1,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 192,
+          "vertices": [
+            {
+              "gx": 0,
+              "gy": 1,
+              "gz": 0,
+              "wx": 0,
+              "wy": 0.2,
+              "wz": 0,
+              "code": 0
+            },
+            {
+              "gx": 0,
+              "gy": 1,
+              "gz": 32,
+              "wx": 0,
+              "wy": 0.2,
+              "wz": 8,
+              "code": 0
+            },
+            {
+              "gx": 64,
+              "gy": 9,
+              "gz": 32,
+              "wx": 16,
+              "wy": 1.8000001,
+              "wz": 8,
+              "code": 0
+            },
+            {
+              "gx": 64,
+              "gy": 9,
+              "gz": 0,
+              "wx": 16,
+              "wy": 1.8000001,
+              "wz": 0,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0,
+            0.2,
+            0
+          ],
+          "max_world": [
+            16,
+            1.8000001,
+            8
+          ]
+        },
+        {
+          "index": 1,
+          "region": 2,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 128,
+          "vertices": [
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 32,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 8,
+              "code": 1
+            },
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 0,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 0,
+              "code": 0
+            },
+            {
+              "gx": 0,
+              "gy": 17,
+              "gz": 0,
+              "wx": 0,
+              "wy": 3.4,
+              "wz": 0,
+              "code": 0
+            },
+            {
+              "gx": 0,
+              "gy": 17,
+              "gz": 32,
+              "wx": 0,
+              "wy": 3.4,
+              "wz": 8,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0,
+            3.4,
+            0
+          ],
+          "max_world": [
+            8,
+            3.4,
+            8
+          ]
+        }
+      ],
+      "detour_polygons": [
+        {
+          "index": 0,
+          "ref": 2,
+          "vert_count": 4,
+          "center": [
+            8,
+            1,
+            4
+          ],
+          "vertices_world": [
+            [
+              0,
+              0.2,
+              0
+            ],
+            [
+              0,
+              0.2,
+              8
+            ],
+            [
+              16,
+              1.8000001,
+              8
+            ],
+            [
+              16,
+              1.8000001,
+              0
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        },
+        {
+          "index": 1,
+          "ref": 3,
+          "vert_count": 4,
+          "center": [
+            4,
+            3.4,
+            4
+          ],
+          "vertices_world": [
+            [
+              8,
+              3.4,
+              8
+            ],
+            [
+              8,
+              3.4,
+              0
+            ],
+            [
+              0,
+              3.4,
+              0
+            ],
+            [
+              0,
+              3.4,
+              8
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        }
+      ],
+      "nearest": {
+        "L0": {
+          "layer": "L0",
+          "ref": 2,
+          "poly_index": 0,
+          "nearest_point": [
+            4,
+            0.30644792,
+            4
+          ],
+          "status": 1073741824
+        },
+        "LH": {
+          "layer": "LH",
+          "ref": 3,
+          "poly_index": 1,
+          "nearest_point": [
+            4,
+            3.3999999,
+            4
+          ],
+          "status": 1073741824
+        },
+        "M": {
+          "layer": "M",
+          "ref": 2,
+          "poly_index": 0,
+          "nearest_point": [
+            12,
+            1.9142867,
+            4
+          ],
+          "status": 1073741824
+        }
+      },
+      "paths": [
+        {
+          "from": "L0",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "L0",
+          "to": "M",
+          "reached_target_ref": true,
+          "success_without_partial": true,
+          "path_poly_count": 1,
+          "status": 1073741824,
+          "partial_result": false,
+          "last_ref_is_target": true,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "LH",
+          "to": "L0",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            3
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        },
+        {
+          "from": "LH",
+          "to": "M",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            3
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        },
+        {
+          "from": "M",
+          "to": "L0",
+          "reached_target_ref": true,
+          "success_without_partial": true,
+          "path_poly_count": 1,
+          "status": 1073741824,
+          "partial_result": false,
+          "last_ref_is_target": true,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "M",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        }
+      ],
+      "checks": {
+        "all_polygons_within_6_vertices": true,
+        "required_L0-\u003eM": true,
+        "required_LH-\u003eM": false,
+        "required_M-\u003eL0": true,
+        "required_M-\u003eLH": false
+      }
+    },
+    "no_high_chain": {
+      "name": "no_high_chain",
+      "variant": "no_high",
+      "filter_mode": "chain",
+      "contour_error_cell_units": 0.2,
+      "edge_max_len_cells": 0,
+      "present_layers": [
+        "L0",
+        "M"
+      ],
+      "stage_counts": {
+        "after_ledge": 1830,
+        "after_low_hanging": 2048,
+        "after_low_height": 1830,
+        "raster_walkable_spans": 2048
+      },
+      "compact_spans": 1830,
+      "cells_with_multiple_spans": 0,
+      "max_region_id": 3,
+      "compact_connections": [
+        {
+          "from": "L0",
+          "to": "L0",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3480
+        },
+        {
+          "from": "M",
+          "to": "M",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3598
+        }
+      ],
+      "regions": [
+        {
+          "id": 1,
+          "spans": 900,
+          "labels": {
+            "L0": 900
+          }
+        },
+        {
+          "id": 2,
+          "spans": 930,
+          "labels": {
+            "M": 930
+          }
+        }
+      ],
+      "contours": [
+        {
+          "index": 0,
+          "region": 1,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 120,
+          "vertices": [
+            {
+              "gx": 1,
+              "gy": 1,
+              "gz": 1,
+              "wx": 0.25,
+              "wy": 0.2,
+              "wz": 0.25,
+              "code": 0
+            },
+            {
+              "gx": 1,
+              "gy": 1,
+              "gz": 31,
+              "wx": 0.25,
+              "wy": 0.2,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 31,
+              "gy": 1,
+              "gz": 31,
+              "wx": 7.75,
+              "wy": 0.2,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 31,
+              "gy": 1,
+              "gz": 1,
+              "wx": 7.75,
+              "wy": 0.2,
+              "wz": 0.25,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0.25,
+            0.2,
+            0.25
+          ],
+          "max_world": [
+            7.75,
+            0.2,
+            7.75
+          ]
+        },
+        {
+          "index": 1,
+          "region": 2,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 122,
+          "vertices": [
+            {
+              "gx": 32,
+              "gy": 9,
+              "gz": 1,
+              "wx": 8,
+              "wy": 1.8000001,
+              "wz": 0.25,
+              "code": 0
+            },
+            {
+              "gx": 32,
+              "gy": 9,
+              "gz": 31,
+              "wx": 8,
+              "wy": 1.8000001,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 63,
+              "gy": 9,
+              "gz": 31,
+              "wx": 15.75,
+              "wy": 1.8000001,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 63,
+              "gy": 9,
+              "gz": 1,
+              "wx": 15.75,
+              "wy": 1.8000001,
+              "wz": 0.25,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            8,
+            1.8000001,
+            0.25
+          ],
+          "max_world": [
+            15.75,
+            1.8000001,
+            7.75
+          ]
+        }
+      ],
+      "detour_polygons": [
+        {
+          "index": 0,
+          "ref": 2,
+          "vert_count": 4,
+          "center": [
+            4,
+            0.2,
+            4
+          ],
+          "vertices_world": [
+            [
+              0.25,
+              0.2,
+              0.25
+            ],
+            [
+              0.25,
+              0.2,
+              7.75
+            ],
+            [
+              7.75,
+              0.2,
+              7.75
+            ],
+            [
+              7.75,
+              0.2,
+              0.25
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        },
+        {
+          "index": 1,
+          "ref": 3,
+          "vert_count": 4,
+          "center": [
+            11.875,
+            1.8000001,
+            4
+          ],
+          "vertices_world": [
+            [
+              8,
+              1.8000001,
+              0.25
+            ],
+            [
+              8,
+              1.8000001,
+              7.75
+            ],
+            [
+              15.75,
+              1.8000001,
+              7.75
+            ],
+            [
+              15.75,
+              1.8000001,
+              0.25
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        }
+      ],
+      "nearest": {
+        "L0": {
+          "layer": "L0",
+          "ref": 2,
+          "poly_index": 0,
+          "nearest_point": [
+            4,
+            0.2,
+            4
+          ],
+          "status": 1073741824
+        },
+        "M": {
+          "layer": "M",
+          "ref": 3,
+          "poly_index": 1,
+          "nearest_point": [
+            12,
+            1.8000001,
+            4
+          ],
+          "status": 1073741824
+        }
+      },
+      "paths": [
+        {
+          "from": "L0",
+          "to": "M",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "M",
+          "to": "L0",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            3
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        }
+      ],
+      "checks": {
+        "all_polygons_within_6_vertices": true,
+        "required_L0-\u003eM": false,
+        "required_M-\u003eL0": false
+      }
+    },
+    "no_low_chain": {
+      "name": "no_low_chain",
+      "variant": "no_low",
+      "filter_mode": "chain",
+      "contour_error_cell_units": 0.2,
+      "edge_max_len_cells": 0,
+      "present_layers": [
+        "LH",
+        "M"
+      ],
+      "stage_counts": {
+        "after_ledge": 1830,
+        "after_low_hanging": 2048,
+        "after_low_height": 1830,
+        "raster_walkable_spans": 2048
+      },
+      "compact_spans": 1830,
+      "cells_with_multiple_spans": 0,
+      "max_region_id": 3,
+      "compact_connections": [
+        {
+          "from": "LH",
+          "to": "LH",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3598
+        },
+        {
+          "from": "M",
+          "to": "M",
+          "dy_grid_cells": 0,
+          "dy_world": 0,
+          "directed_span_directions": 3480
+        }
+      ],
+      "regions": [
+        {
+          "id": 1,
+          "spans": 930,
+          "labels": {
+            "LH": 930
+          }
+        },
+        {
+          "id": 2,
+          "spans": 900,
+          "labels": {
+            "M": 900
+          }
+        }
+      ],
+      "contours": [
+        {
+          "index": 0,
+          "region": 1,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 122,
+          "vertices": [
+            {
+              "gx": 1,
+              "gy": 17,
+              "gz": 1,
+              "wx": 0.25,
+              "wy": 3.4,
+              "wz": 0.25,
+              "code": 0
+            },
+            {
+              "gx": 1,
+              "gy": 17,
+              "gz": 31,
+              "wx": 0.25,
+              "wy": 3.4,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 31,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 32,
+              "gy": 17,
+              "gz": 1,
+              "wx": 8,
+              "wy": 3.4,
+              "wz": 0.25,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            0.25,
+            3.4,
+            0.25
+          ],
+          "max_world": [
+            8,
+            3.4,
+            7.75
+          ]
+        },
+        {
+          "index": 1,
+          "region": 2,
+          "area": 63,
+          "simplified_vertices": 4,
+          "raw_vertices": 120,
+          "vertices": [
+            {
+              "gx": 33,
+              "gy": 9,
+              "gz": 1,
+              "wx": 8.25,
+              "wy": 1.8000001,
+              "wz": 0.25,
+              "code": 0
+            },
+            {
+              "gx": 33,
+              "gy": 9,
+              "gz": 31,
+              "wx": 8.25,
+              "wy": 1.8000001,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 63,
+              "gy": 9,
+              "gz": 31,
+              "wx": 15.75,
+              "wy": 1.8000001,
+              "wz": 7.75,
+              "code": 0
+            },
+            {
+              "gx": 63,
+              "gy": 9,
+              "gz": 1,
+              "wx": 15.75,
+              "wy": 1.8000001,
+              "wz": 0.25,
+              "code": 0
+            }
+          ],
+          "min_world": [
+            8.25,
+            1.8000001,
+            0.25
+          ],
+          "max_world": [
+            15.75,
+            1.8000001,
+            7.75
+          ]
+        }
+      ],
+      "detour_polygons": [
+        {
+          "index": 0,
+          "ref": 2,
+          "vert_count": 4,
+          "center": [
+            4.125,
+            3.4,
+            4
+          ],
+          "vertices_world": [
+            [
+              0.25,
+              3.4,
+              0.25
+            ],
+            [
+              0.25,
+              3.4,
+              7.75
+            ],
+            [
+              8,
+              3.4,
+              7.75
+            ],
+            [
+              8,
+              3.4,
+              0.25
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        },
+        {
+          "index": 1,
+          "ref": 3,
+          "vert_count": 4,
+          "center": [
+            12,
+            1.8000001,
+            4
+          ],
+          "vertices_world": [
+            [
+              8.25,
+              1.8000001,
+              0.25
+            ],
+            [
+              8.25,
+              1.8000001,
+              7.75
+            ],
+            [
+              15.75,
+              1.8000001,
+              7.75
+            ],
+            [
+              15.75,
+              1.8000001,
+              0.25
+            ]
+          ],
+          "flags": 1,
+          "area": 0,
+          "type": 0,
+          "link_poly_indices": []
+        }
+      ],
+      "nearest": {
+        "LH": {
+          "layer": "LH",
+          "ref": 2,
+          "poly_index": 0,
+          "nearest_point": [
+            4,
+            3.4,
+            4
+          ],
+          "status": 1073741824
+        },
+        "M": {
+          "layer": "M",
+          "ref": 3,
+          "poly_index": 1,
+          "nearest_point": [
+            12,
+            1.8000001,
+            4
+          ],
+          "status": 1073741824
+        }
+      },
+      "paths": [
+        {
+          "from": "LH",
+          "to": "M",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            2
+          ],
+          "path_poly_indices": [
+            0
+          ]
+        },
+        {
+          "from": "M",
+          "to": "LH",
+          "reached_target_ref": false,
+          "success_without_partial": false,
+          "path_poly_count": 1,
+          "status": 1073741888,
+          "partial_result": true,
+          "last_ref_is_target": false,
+          "path_refs": [
+            3
+          ],
+          "path_poly_indices": [
+            1
+          ]
+        }
+      ],
+      "checks": {
+        "all_polygons_within_6_vertices": true,
+        "required_LH-\u003eM": false,
+        "required_M-\u003eLH": false
+      }
+    }
+  },
+  "layered_grids_with_explicit_connections": {
+    "layers": [
+      {
+        "id": "L0",
+        "recast_stage": {
+          "name": "explicit_layer_L0",
+          "variant": "single_L0",
+          "filter_mode": "chain",
+          "contour_error_cell_units": 0.2,
+          "edge_max_len_cells": 0,
+          "present_layers": [
+            "L0"
+          ],
+          "stage_counts": {
+            "after_ledge": 900,
+            "after_low_hanging": 1024,
+            "after_low_height": 900,
+            "raster_walkable_spans": 1024
+          },
+          "compact_spans": 900,
+          "cells_with_multiple_spans": 0,
+          "max_region_id": 2,
+          "compact_connections": [
+            {
+              "from": "L0",
+              "to": "L0",
+              "dy_grid_cells": 0,
+              "dy_world": 0,
+              "directed_span_directions": 3480
+            }
+          ],
+          "regions": [
+            {
+              "id": 1,
+              "spans": 900,
+              "labels": {
+                "L0": 900
+              }
+            }
+          ],
+          "contours": [
+            {
+              "index": 0,
+              "region": 1,
+              "area": 63,
+              "simplified_vertices": 4,
+              "raw_vertices": 120,
+              "vertices": [
+                {
+                  "gx": 1,
+                  "gy": 1,
+                  "gz": 1,
+                  "wx": 0.25,
+                  "wy": 0.2,
+                  "wz": 0.25,
+                  "code": 0
+                },
+                {
+                  "gx": 1,
+                  "gy": 1,
+                  "gz": 31,
+                  "wx": 0.25,
+                  "wy": 0.2,
+                  "wz": 7.75,
+                  "code": 0
+                },
+                {
+                  "gx": 31,
+                  "gy": 1,
+                  "gz": 31,
+                  "wx": 7.75,
+                  "wy": 0.2,
+                  "wz": 7.75,
+                  "code": 0
+                },
+                {
+                  "gx": 31,
+                  "gy": 1,
+                  "gz": 1,
+                  "wx": 7.75,
+                  "wy": 0.2,
+                  "wz": 0.25,
+                  "code": 0
+                }
+              ],
+              "min_world": [
+                0.25,
+                0.2,
+                0.25
+              ],
+              "max_world": [
+                7.75,
+                0.2,
+                7.75
+              ]
+            }
+          ],
+          "detour_polygons": [
+            {
+              "index": 0,
+              "ref": 1,
+              "vert_count": 4,
+              "center": [
+                4,
+                0.2,
+                4
+              ],
+              "vertices_world": [
+                [
+                  0.25,
+                  0.2,
+                  0.25
+                ],
+                [
+                  0.25,
+                  0.2,
+                  7.75
+                ],
+                [
+                  7.75,
+                  0.2,
+                  7.75
+                ],
+                [
+                  7.75,
+                  0.2,
+                  0.25
+                ]
+              ],
+              "flags": 1,
+              "area": 0,
+              "type": 0,
+              "link_poly_indices": []
+            }
+          ],
+          "nearest": {},
+          "paths": [],
+          "checks": {}
+        },
+        "interior_nearest": {
+          "layer": "L0",
+          "ref": 1,
+          "poly_index": 0,
+          "nearest_point": [
+            4,
+            0.2,
+            4
+          ],
+          "status": 1073741824
+        },
+        "safe_portal": {
+          "layer": "L0",
+          "side": "east_toward_middle",
+          "point_world": [
+            7.75,
+            0.2,
+            4
+          ],
+          "grid": [
+            31,
+            1,
+            16
+          ],
+          "nearest_ref": 1,
+          "nearest_poly_index": 0,
+          "nearest_point": [
+            7.75,
+            0.2,
+            4
+          ],
+          "interior_to_portal_walk": {
+            "from": "L0",
+            "to": "L0_portal",
+            "reached_target_ref": true,
+            "success_without_partial": true,
+            "path_poly_count": 1,
+            "status": 1073741824,
+            "partial_result": false,
+            "last_ref_is_target": true,
+            "path_refs": [
+              1
+            ],
+            "path_poly_indices": [
+              0
+            ]
+          },
+          "portal_to_interior_walk": {
+            "from": "L0_portal",
+            "to": "L0",
+            "reached_target_ref": true,
+            "success_without_partial": true,
+            "path_poly_count": 1,
+            "status": 1073741824,
+            "partial_result": false,
+            "last_ref_is_target": true,
+            "path_refs": [
+              1
+            ],
+            "path_poly_indices": [
+              0
+            ]
+          }
+        }
+      },
+      {
+        "id": "LH",
+        "recast_stage": {
+          "name": "explicit_layer_LH",
+          "variant": "single_LH",
+          "filter_mode": "chain",
+          "contour_error_cell_units": 0.2,
+          "edge_max_len_cells": 0,
+          "present_layers": [
+            "LH"
+          ],
+          "stage_counts": {
+            "after_ledge": 900,
+            "after_low_hanging": 1024,
+            "after_low_height": 900,
+            "raster_walkable_spans": 1024
+          },
+          "compact_spans": 900,
+          "cells_with_multiple_spans": 0,
+          "max_region_id": 2,
+          "compact_connections": [
+            {
+              "from": "LH",
+              "to": "LH",
+              "dy_grid_cells": 0,
+              "dy_world": 0,
+              "directed_span_directions": 3480
+            }
+          ],
+          "regions": [
+            {
+              "id": 1,
+              "spans": 900,
+              "labels": {
+                "LH": 900
+              }
+            }
+          ],
+          "contours": [
+            {
+              "index": 0,
+              "region": 1,
+              "area": 63,
+              "simplified_vertices": 4,
+              "raw_vertices": 120,
+              "vertices": [
+                {
+                  "gx": 1,
+                  "gy": 17,
+                  "gz": 1,
+                  "wx": 0.25,
+                  "wy": 3.4,
+                  "wz": 0.25,
+                  "code": 0
+                },
+                {
+                  "gx": 1,
+                  "gy": 17,
+                  "gz": 31,
+                  "wx": 0.25,
+                  "wy": 3.4,
+                  "wz": 7.75,
+                  "code": 0
+                },
+                {
+                  "gx": 31,
+                  "gy": 17,
+                  "gz": 31,
+                  "wx": 7.75,
+                  "wy": 3.4,
+                  "wz": 7.75,
+                  "code": 0
+                },
+                {
+                  "gx": 31,
+                  "gy": 17,
+                  "gz": 1,
+                  "wx": 7.75,
+                  "wy": 3.4,
+                  "wz": 0.25,
+                  "code": 0
+                }
+              ],
+              "min_world": [
+                0.25,
+                3.4,
+                0.25
+              ],
+              "max_world": [
+                7.75,
+                3.4,
+                7.75
+              ]
+            }
+          ],
+          "detour_polygons": [
+            {
+              "index": 0,
+              "ref": 1,
+              "vert_count": 4,
+              "center": [
+                4,
+                3.4,
+                4
+              ],
+              "vertices_world": [
+                [
+                  0.25,
+                  3.4,
+                  0.25
+                ],
+                [
+                  0.25,
+                  3.4,
+                  7.75
+                ],
+                [
+                  7.75,
+                  3.4,
+                  7.75
+                ],
+                [
+                  7.75,
+                  3.4,
+                  0.25
+                ]
+              ],
+              "flags": 1,
+              "area": 0,
+              "type": 0,
+              "link_poly_indices": []
+            }
+          ],
+          "nearest": {},
+          "paths": [],
+          "checks": {}
+        },
+        "interior_nearest": {
+          "layer": "LH",
+          "ref": 1,
+          "poly_index": 0,
+          "nearest_point": [
+            4,
+            3.4,
+            4
+          ],
+          "status": 1073741824
+        },
+        "safe_portal": {
+          "layer": "LH",
+          "side": "east_toward_middle",
+          "point_world": [
+            7.75,
+            3.4,
+            4
+          ],
+          "grid": [
+            31,
+            17,
+            16
+          ],
+          "nearest_ref": 1,
+          "nearest_poly_index": 0,
+          "nearest_point": [
+            7.75,
+            3.4,
+            4
+          ],
+          "interior_to_portal_walk": {
+            "from": "LH",
+            "to": "LH_portal",
+            "reached_target_ref": true,
+            "success_without_partial": true,
+            "path_poly_count": 1,
+            "status": 1073741824,
+            "partial_result": false,
+            "last_ref_is_target": true,
+            "path_refs": [
+              1
+            ],
+            "path_poly_indices": [
+              0
+            ]
+          },
+          "portal_to_interior_walk": {
+            "from": "LH_portal",
+            "to": "LH",
+            "reached_target_ref": true,
+            "success_without_partial": true,
+            "path_poly_count": 1,
+            "status": 1073741824,
+            "partial_result": false,
+            "last_ref_is_target": true,
+            "path_refs": [
+              1
+            ],
+            "path_poly_indices": [
+              0
+            ]
+          }
+        }
+      },
+      {
+        "id": "M",
+        "recast_stage": {
+          "name": "explicit_layer_M",
+          "variant": "single_M",
+          "filter_mode": "chain",
+          "contour_error_cell_units": 0.2,
+          "edge_max_len_cells": 0,
+          "present_layers": [
+            "M"
+          ],
+          "stage_counts": {
+            "after_ledge": 900,
+            "after_low_hanging": 1024,
+            "after_low_height": 900,
+            "raster_walkable_spans": 1024
+          },
+          "compact_spans": 900,
+          "cells_with_multiple_spans": 0,
+          "max_region_id": 2,
+          "compact_connections": [
+            {
+              "from": "M",
+              "to": "M",
+              "dy_grid_cells": 0,
+              "dy_world": 0,
+              "directed_span_directions": 3480
+            }
+          ],
+          "regions": [
+            {
+              "id": 1,
+              "spans": 900,
+              "labels": {
+                "M": 900
+              }
+            }
+          ],
+          "contours": [
+            {
+              "index": 0,
+              "region": 1,
+              "area": 63,
+              "simplified_vertices": 4,
+              "raw_vertices": 120,
+              "vertices": [
+                {
+                  "gx": 33,
+                  "gy": 9,
+                  "gz": 1,
+                  "wx": 8.25,
+                  "wy": 1.8000001,
+                  "wz": 0.25,
+                  "code": 0
+                },
+                {
+                  "gx": 33,
+                  "gy": 9,
+                  "gz": 31,
+                  "wx": 8.25,
+                  "wy": 1.8000001,
+                  "wz": 7.75,
+                  "code": 0
+                },
+                {
+                  "gx": 63,
+                  "gy": 9,
+                  "gz": 31,
+                  "wx": 15.75,
+                  "wy": 1.8000001,
+                  "wz": 7.75,
+                  "code": 0
+                },
+                {
+                  "gx": 63,
+                  "gy": 9,
+                  "gz": 1,
+                  "wx": 15.75,
+                  "wy": 1.8000001,
+                  "wz": 0.25,
+                  "code": 0
+                }
+              ],
+              "min_world": [
+                8.25,
+                1.8000001,
+                0.25
+              ],
+              "max_world": [
+                15.75,
+                1.8000001,
+                7.75
+              ]
+            }
+          ],
+          "detour_polygons": [
+            {
+              "index": 0,
+              "ref": 1,
+              "vert_count": 4,
+              "center": [
+                12,
+                1.8000001,
+                4
+              ],
+              "vertices_world": [
+                [
+                  8.25,
+                  1.8000001,
+                  0.25
+                ],
+                [
+                  8.25,
+                  1.8000001,
+                  7.75
+                ],
+                [
+                  15.75,
+                  1.8000001,
+                  7.75
+                ],
+                [
+                  15.75,
+                  1.8000001,
+                  0.25
+                ]
+              ],
+              "flags": 1,
+              "area": 0,
+              "type": 0,
+              "link_poly_indices": []
+            }
+          ],
+          "nearest": {},
+          "paths": [],
+          "checks": {}
+        },
+        "interior_nearest": {
+          "layer": "M",
+          "ref": 1,
+          "poly_index": 0,
+          "nearest_point": [
+            12,
+            1.8000001,
+            4
+          ],
+          "status": 1073741824
+        },
+        "safe_portal": {
+          "layer": "M",
+          "side": "west_toward_left",
+          "point_world": [
+            8.25,
+            1.8000001,
+            4
+          ],
+          "grid": [
+            33,
+            9,
+            16
+          ],
+          "nearest_ref": 1,
+          "nearest_poly_index": 0,
+          "nearest_point": [
+            8.25,
+            1.8000001,
+            4
+          ],
+          "interior_to_portal_walk": {
+            "from": "M",
+            "to": "M_portal",
+            "reached_target_ref": true,
+            "success_without_partial": true,
+            "path_poly_count": 1,
+            "status": 1073741824,
+            "partial_result": false,
+            "last_ref_is_target": true,
+            "path_refs": [
+              1
+            ],
+            "path_poly_indices": [
+              0
+            ]
+          },
+          "portal_to_interior_walk": {
+            "from": "M_portal",
+            "to": "M",
+            "reached_target_ref": true,
+            "success_without_partial": true,
+            "path_poly_count": 1,
+            "status": 1073741824,
+            "partial_result": false,
+            "last_ref_is_target": true,
+            "path_refs": [
+              1
+            ],
+            "path_poly_indices": [
+              0
+            ]
+          }
+        }
+      }
+    ],
+    "connectors": [
+      {
+        "id": "EX_L0_M",
+        "from_layer": "L0",
+        "to_layer": "M",
+        "endpoint_a": [
+          7.75,
+          0.2,
+          4
+        ],
+        "endpoint_b": [
+          8.25,
+          1.8000001,
+          4
+        ],
+        "vertical_delta_world": 1.6,
+        "horizontal_gap_world": 0.5,
+        "connection_length": 1.6763055,
+        "agent_climb_limit": 1.8,
+        "climb_within_limit": true,
+        "required_headroom": 1.2,
+        "headroom_checked": true,
+        "bidirectional_by_default": true
+      },
+      {
+        "id": "EX_M_LH",
+        "from_layer": "M",
+        "to_layer": "LH",
+        "endpoint_a": [
+          8.25,
+          1.8000001,
+          4
+        ],
+        "endpoint_b": [
+          7.75,
+          3.4,
+          4
+        ],
+        "vertical_delta_world": 1.6,
+        "horizontal_gap_world": 0.5,
+        "connection_length": 1.6763055,
+        "agent_climb_limit": 1.8,
+        "climb_within_limit": true,
+        "required_headroom": 1.2,
+        "headroom_checked": true,
+        "bidirectional_by_default": true
+      }
+    ],
+    "selected_bidirectional_routes": [
+      {
+        "pair": [
+          "L0",
+          "LH"
+        ],
+        "reachable": true,
+        "layer_sequence": [
+          "L0",
+          "M",
+          "LH"
+        ],
+        "connector_sequence": [
+          "EX_L0_M",
+          "EX_M_LH"
+        ],
+        "segments": [
+          {
+            "layer": "L0",
+            "local_walk_check": {
+              "from": "L0",
+              "to": "L0_portal",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          },
+          {
+            "connector": "EX_L0_M"
+          },
+          {
+            "layer": "M"
+          },
+          {
+            "connector": "EX_M_LH"
+          },
+          {
+            "layer": "LH",
+            "local_walk_check": {
+              "from": "LH_portal",
+              "to": "LH",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "pair": [
+          "L0",
+          "M"
+        ],
+        "reachable": true,
+        "layer_sequence": [
+          "L0",
+          "M"
+        ],
+        "connector_sequence": [
+          "EX_L0_M"
+        ],
+        "segments": [
+          {
+            "layer": "L0",
+            "local_walk_check": {
+              "from": "L0",
+              "to": "L0_portal",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          },
+          {
+            "connector": "EX_L0_M"
+          },
+          {
+            "layer": "M",
+            "local_walk_check": {
+              "from": "M_portal",
+              "to": "M",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "pair": [
+          "LH",
+          "L0"
+        ],
+        "reachable": true,
+        "layer_sequence": [
+          "LH",
+          "M",
+          "L0"
+        ],
+        "connector_sequence": [
+          "EX_M_LH",
+          "EX_L0_M"
+        ],
+        "segments": [
+          {
+            "layer": "LH",
+            "local_walk_check": {
+              "from": "LH",
+              "to": "LH_portal",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          },
+          {
+            "connector": "EX_M_LH"
+          },
+          {
+            "layer": "M"
+          },
+          {
+            "connector": "EX_L0_M"
+          },
+          {
+            "layer": "L0",
+            "local_walk_check": {
+              "from": "L0_portal",
+              "to": "L0",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "pair": [
+          "LH",
+          "M"
+        ],
+        "reachable": true,
+        "layer_sequence": [
+          "LH",
+          "M"
+        ],
+        "connector_sequence": [
+          "EX_M_LH"
+        ],
+        "segments": [
+          {
+            "layer": "LH",
+            "local_walk_check": {
+              "from": "LH",
+              "to": "LH_portal",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          },
+          {
+            "connector": "EX_M_LH"
+          },
+          {
+            "layer": "M",
+            "local_walk_check": {
+              "from": "M_portal",
+              "to": "M",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "pair": [
+          "M",
+          "L0"
+        ],
+        "reachable": true,
+        "layer_sequence": [
+          "M",
+          "L0"
+        ],
+        "connector_sequence": [
+          "EX_L0_M"
+        ],
+        "segments": [
+          {
+            "layer": "M",
+            "local_walk_check": {
+              "from": "M",
+              "to": "M_portal",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          },
+          {
+            "connector": "EX_L0_M"
+          },
+          {
+            "layer": "L0",
+            "local_walk_check": {
+              "from": "L0_portal",
+              "to": "L0",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "pair": [
+          "M",
+          "LH"
+        ],
+        "reachable": true,
+        "layer_sequence": [
+          "M",
+          "LH"
+        ],
+        "connector_sequence": [
+          "EX_M_LH"
+        ],
+        "segments": [
+          {
+            "layer": "M",
+            "local_walk_check": {
+              "from": "M",
+              "to": "M_portal",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          },
+          {
+            "connector": "EX_M_LH"
+          },
+          {
+            "layer": "LH",
+            "local_walk_check": {
+              "from": "LH_portal",
+              "to": "LH",
+              "reached_target_ref": true,
+              "success_without_partial": true,
+              "path_poly_count": 1,
+              "status": 1073741824,
+              "partial_result": false,
+              "last_ref_is_target": true,
+              "path_refs": [
+                1
+              ],
+              "path_poly_indices": [
+                0
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "removal_controls": {
+      "remove_high__L0_M": [
+        {
+          "pair": [
+            "L0",
+            "M"
+          ],
+          "reachable": true,
+          "layer_sequence": [
+            "L0",
+            "M"
+          ],
+          "connector_sequence": [
+            "EX_L0_M"
+          ],
+          "segments": [
+            {
+              "layer": "L0",
+              "local_walk_check": {
+                "from": "L0",
+                "to": "L0_portal",
+                "reached_target_ref": true,
+                "success_without_partial": true,
+                "path_poly_count": 1,
+                "status": 1073741824,
+                "partial_result": false,
+                "last_ref_is_target": true,
+                "path_refs": [
+                  1
+                ],
+                "path_poly_indices": [
+                  0
+                ]
+              }
+            },
+            {
+              "connector": "EX_L0_M"
+            },
+            {
+              "layer": "M",
+              "local_walk_check": {
+                "from": "M_portal",
+                "to": "M",
+                "reached_target_ref": true,
+                "success_without_partial": true,
+                "path_poly_count": 1,
+                "status": 1073741824,
+                "partial_result": false,
+                "last_ref_is_target": true,
+                "path_refs": [
+                  1
+                ],
+                "path_poly_indices": [
+                  0
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pair": [
+            "M",
+            "L0"
+          ],
+          "reachable": true,
+          "layer_sequence": [
+            "M",
+            "L0"
+          ],
+          "connector_sequence": [
+            "EX_L0_M"
+          ],
+          "segments": [
+            {
+              "layer": "M",
+              "local_walk_check": {
+                "from": "M",
+                "to": "M_portal",
+                "reached_target_ref": true,
+                "success_without_partial": true,
+                "path_poly_count": 1,
+                "status": 1073741824,
+                "partial_result": false,
+                "last_ref_is_target": true,
+                "path_refs": [
+                  1
+                ],
+                "path_poly_indices": [
+                  0
+                ]
+              }
+            },
+            {
+              "connector": "EX_L0_M"
+            },
+            {
+              "layer": "L0",
+              "local_walk_check": {
+                "from": "L0_portal",
+                "to": "L0",
+                "reached_target_ref": true,
+                "success_without_partial": true,
+                "path_poly_count": 1,
+                "status": 1073741824,
+                "partial_result": false,
+                "last_ref_is_target": true,
+                "path_refs": [
+                  1
+                ],
+                "path_poly_indices": [
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "remove_low__M_LH": [
+        {
+          "pair": [
+            "M",
+            "LH"
+          ],
+          "reachable": true,
+          "layer_sequence": [
+            "M",
+            "LH"
+          ],
+          "connector_sequence": [
+            "EX_M_LH"
+          ],
+          "segments": [
+            {
+              "layer": "M",
+              "local_walk_check": {
+                "from": "M",
+                "to": "M_portal",
+                "reached_target_ref": true,
+                "success_without_partial": true,
+                "path_poly_count": 1,
+                "status": 1073741824,
+                "partial_result": false,
+                "last_ref_is_target": true,
+                "path_refs": [
+                  1
+                ],
+                "path_poly_indices": [
+                  0
+                ]
+              }
+            },
+            {
+              "connector": "EX_M_LH"
+            },
+            {
+              "layer": "LH",
+              "local_walk_check": {
+                "from": "LH_portal",
+                "to": "LH",
+                "reached_target_ref": true,
+                "success_without_partial": true,
+                "path_poly_count": 1,
+                "status": 1073741824,
+                "partial_result": false,
+                "last_ref_is_target": true,
+                "path_refs": [
+                  1
+                ],
+                "path_poly_indices": [
+                  0
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pair": [
+            "LH",
+            "M"
+          ],
+          "reachable": true,
+          "layer_sequence": [
+            "LH",
+            "M"
+          ],
+          "connector_sequence": [
+            "EX_M_LH"
+          ],
+          "segments": [
+            {
+              "layer": "LH",
+              "local_walk_check": {
+                "from": "LH",
+                "to": "LH_portal",
+                "reached_target_ref": true,
+                "success_without_partial": true,
+                "path_poly_count": 1,
+                "status": 1073741824,
+                "partial_result": false,
+                "last_ref_is_target": true,
+                "path_refs": [
+                  1
+                ],
+                "path_poly_indices": [
+                  0
+                ]
+              }
+            },
+            {
+              "connector": "EX_M_LH"
+            },
+            {
+              "layer": "M",
+              "local_walk_check": {
+                "from": "M_portal",
+                "to": "M",
+                "reached_target_ref": true,
+                "success_without_partial": true,
+                "path_poly_count": 1,
+                "status": 1073741824,
+                "partial_result": false,
+                "last_ref_is_target": true,
+                "path_refs": [
+                  1
+                ],
+                "path_poly_indices": [
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "direction_matrices": [
+      {
+        "mode": "bidirectional_explicit_links",
+        "edges": [
+          {
+            "from": "L0",
+            "to": "M",
+            "connector": "EX_L0_M"
+          },
+          {
+            "from": "M",
+            "to": "L0",
+            "connector": "EX_L0_M"
+          },
+          {
+            "from": "M",
+            "to": "LH",
+            "connector": "EX_M_LH"
+          },
+          {
+            "from": "LH",
+            "to": "M",
+            "connector": "EX_M_LH"
+          }
+        ],
+        "routes": [
+          {
+            "pair": [
+              "L0",
+              "LH"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "L0",
+              "M",
+              "LH"
+            ],
+            "connector_sequence": [
+              "EX_L0_M",
+              "EX_M_LH"
+            ],
+            "segments": [
+              {
+                "layer": "L0",
+                "local_walk_check": {
+                  "from": "L0",
+                  "to": "L0_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_L0_M"
+              },
+              {
+                "layer": "M"
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH_portal",
+                  "to": "LH",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "L0",
+              "M"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "L0",
+              "M"
+            ],
+            "connector_sequence": [
+              "EX_L0_M"
+            ],
+            "segments": [
+              {
+                "layer": "L0",
+                "local_walk_check": {
+                  "from": "L0",
+                  "to": "L0_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_L0_M"
+              },
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M_portal",
+                  "to": "M",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "LH",
+              "L0"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "LH",
+              "M",
+              "L0"
+            ],
+            "connector_sequence": [
+              "EX_M_LH",
+              "EX_L0_M"
+            ],
+            "segments": [
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH",
+                  "to": "LH_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "M"
+              },
+              {
+                "connector": "EX_L0_M"
+              },
+              {
+                "layer": "L0",
+                "local_walk_check": {
+                  "from": "L0_portal",
+                  "to": "L0",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "LH",
+              "M"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "LH",
+              "M"
+            ],
+            "connector_sequence": [
+              "EX_M_LH"
+            ],
+            "segments": [
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH",
+                  "to": "LH_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M_portal",
+                  "to": "M",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "M",
+              "L0"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "M",
+              "L0"
+            ],
+            "connector_sequence": [
+              "EX_L0_M"
+            ],
+            "segments": [
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M",
+                  "to": "M_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_L0_M"
+              },
+              {
+                "layer": "L0",
+                "local_walk_check": {
+                  "from": "L0_portal",
+                  "to": "L0",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "M",
+              "LH"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "M",
+              "LH"
+            ],
+            "connector_sequence": [
+              "EX_M_LH"
+            ],
+            "segments": [
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M",
+                  "to": "M_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH_portal",
+                  "to": "LH",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "upward_only_L0_to_M_to_LH",
+        "edges": [
+          {
+            "from": "L0",
+            "to": "M",
+            "connector": "EX_L0_M"
+          },
+          {
+            "from": "M",
+            "to": "LH",
+            "connector": "EX_M_LH"
+          }
+        ],
+        "routes": [
+          {
+            "pair": [
+              "L0",
+              "LH"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "L0",
+              "M",
+              "LH"
+            ],
+            "connector_sequence": [
+              "EX_L0_M",
+              "EX_M_LH"
+            ],
+            "segments": [
+              {
+                "layer": "L0",
+                "local_walk_check": {
+                  "from": "L0",
+                  "to": "L0_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_L0_M"
+              },
+              {
+                "layer": "M"
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH_portal",
+                  "to": "LH",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "L0",
+              "M"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "L0",
+              "M"
+            ],
+            "connector_sequence": [
+              "EX_L0_M"
+            ],
+            "segments": [
+              {
+                "layer": "L0",
+                "local_walk_check": {
+                  "from": "L0",
+                  "to": "L0_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_L0_M"
+              },
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M_portal",
+                  "to": "M",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "LH",
+              "L0"
+            ],
+            "reachable": false,
+            "layer_sequence": [],
+            "connector_sequence": [],
+            "segments": []
+          },
+          {
+            "pair": [
+              "LH",
+              "M"
+            ],
+            "reachable": false,
+            "layer_sequence": [],
+            "connector_sequence": [],
+            "segments": []
+          },
+          {
+            "pair": [
+              "M",
+              "L0"
+            ],
+            "reachable": false,
+            "layer_sequence": [],
+            "connector_sequence": [],
+            "segments": []
+          },
+          {
+            "pair": [
+              "M",
+              "LH"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "M",
+              "LH"
+            ],
+            "connector_sequence": [
+              "EX_M_LH"
+            ],
+            "segments": [
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M",
+                  "to": "M_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH_portal",
+                  "to": "LH",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "downward_only_LH_to_M_to_L0",
+        "edges": [
+          {
+            "from": "M",
+            "to": "L0",
+            "connector": "EX_L0_M"
+          },
+          {
+            "from": "LH",
+            "to": "M",
+            "connector": "EX_M_LH"
+          }
+        ],
+        "routes": [
+          {
+            "pair": [
+              "L0",
+              "LH"
+            ],
+            "reachable": false,
+            "layer_sequence": [],
+            "connector_sequence": [],
+            "segments": []
+          },
+          {
+            "pair": [
+              "L0",
+              "M"
+            ],
+            "reachable": false,
+            "layer_sequence": [],
+            "connector_sequence": [],
+            "segments": []
+          },
+          {
+            "pair": [
+              "LH",
+              "L0"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "LH",
+              "M",
+              "L0"
+            ],
+            "connector_sequence": [
+              "EX_M_LH",
+              "EX_L0_M"
+            ],
+            "segments": [
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH",
+                  "to": "LH_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "M"
+              },
+              {
+                "connector": "EX_L0_M"
+              },
+              {
+                "layer": "L0",
+                "local_walk_check": {
+                  "from": "L0_portal",
+                  "to": "L0",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "LH",
+              "M"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "LH",
+              "M"
+            ],
+            "connector_sequence": [
+              "EX_M_LH"
+            ],
+            "segments": [
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH",
+                  "to": "LH_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M_portal",
+                  "to": "M",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "M",
+              "L0"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "M",
+              "L0"
+            ],
+            "connector_sequence": [
+              "EX_L0_M"
+            ],
+            "segments": [
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M",
+                  "to": "M_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_L0_M"
+              },
+              {
+                "layer": "L0",
+                "local_walk_check": {
+                  "from": "L0_portal",
+                  "to": "L0",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "M",
+              "LH"
+            ],
+            "reachable": false,
+            "layer_sequence": [],
+            "connector_sequence": [],
+            "segments": []
+          }
+        ]
+      },
+      {
+        "mode": "L0_M_one_way_plus_M_LH_bidir",
+        "edges": [
+          {
+            "from": "L0",
+            "to": "M",
+            "connector": "EX_L0_M"
+          },
+          {
+            "from": "M",
+            "to": "LH",
+            "connector": "EX_M_LH"
+          },
+          {
+            "from": "LH",
+            "to": "M",
+            "connector": "EX_M_LH"
+          }
+        ],
+        "routes": [
+          {
+            "pair": [
+              "L0",
+              "LH"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "L0",
+              "M",
+              "LH"
+            ],
+            "connector_sequence": [
+              "EX_L0_M",
+              "EX_M_LH"
+            ],
+            "segments": [
+              {
+                "layer": "L0",
+                "local_walk_check": {
+                  "from": "L0",
+                  "to": "L0_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_L0_M"
+              },
+              {
+                "layer": "M"
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH_portal",
+                  "to": "LH",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "L0",
+              "M"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "L0",
+              "M"
+            ],
+            "connector_sequence": [
+              "EX_L0_M"
+            ],
+            "segments": [
+              {
+                "layer": "L0",
+                "local_walk_check": {
+                  "from": "L0",
+                  "to": "L0_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_L0_M"
+              },
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M_portal",
+                  "to": "M",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "LH",
+              "L0"
+            ],
+            "reachable": false,
+            "layer_sequence": [],
+            "connector_sequence": [],
+            "segments": []
+          },
+          {
+            "pair": [
+              "LH",
+              "M"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "LH",
+              "M"
+            ],
+            "connector_sequence": [
+              "EX_M_LH"
+            ],
+            "segments": [
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH",
+                  "to": "LH_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M_portal",
+                  "to": "M",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "pair": [
+              "M",
+              "L0"
+            ],
+            "reachable": false,
+            "layer_sequence": [],
+            "connector_sequence": [],
+            "segments": []
+          },
+          {
+            "pair": [
+              "M",
+              "LH"
+            ],
+            "reachable": true,
+            "layer_sequence": [
+              "M",
+              "LH"
+            ],
+            "connector_sequence": [
+              "EX_M_LH"
+            ],
+            "segments": [
+              {
+                "layer": "M",
+                "local_walk_check": {
+                  "from": "M",
+                  "to": "M_portal",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              },
+              {
+                "connector": "EX_M_LH"
+              },
+              {
+                "layer": "LH",
+                "local_walk_check": {
+                  "from": "LH_portal",
+                  "to": "LH",
+                  "reached_target_ref": true,
+                  "success_without_partial": true,
+                  "path_poly_count": 1,
+                  "status": 1073741824,
+                  "partial_result": false,
+                  "last_ref_is_target": true,
+                  "path_refs": [
+                    1
+                  ],
+                  "path_poly_indices": [
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "checks": {
+      "agent_radius_zero_means_no_erosion_expansion": true,
+      "all_connectors_within_climb_1_8": true,
+      "all_final_polygons_at_most_6_vertices": true,
+      "all_source_triangles_horizontal_slope_0_le_45": true,
+      "control_no_high_L0_M_bidir": true,
+      "control_no_low_M_LH_bidir": true,
+      "direction_down_only_allows_downward": true,
+      "direction_down_only_blocks_upward": true,
+      "direction_up_only_allows_upward": true,
+      "direction_up_only_blocks_downward": true,
+      "each_layer_has_no_automatic_cross_layer_connection": true,
+      "each_layer_uses_safety_chain": true,
+      "mixed_direction_L0_to_M_allowed_M_to_L0_blocked": true,
+      "ordinary_walk_edges_remain_filtered_per_layer": true,
+      "selected_bidir_all_required_pairs": true,
+      "stacked_L0_LH_physical_headroom_ge_1_2": true,
+      "stacked_L0_LH_quantized_headroom_ge_1_2": true
+    }
+  },
+  "key_findings": {
+    "baseline_chain": "Exact chain retains only inset safe regions and produces three disconnected Detour polygons; all required cross-layer paths return PartialResult.",
+    "disable_ledge": "Removing ledge filtering restores compact cross-layer counts but merges L0+M into one projected quad and creates a fictitious long ramp; M's one packed direction chooses L0 and does not obtain a reverse M-to-LH layer link.",
+    "explicit": "Independent per-layer Recast grids preserve edge/headroom filtering; two bidirectional typed connectors with 1.6 m vertical delta and 0.5 m safe-portal XZ gap satisfy all required routes and direction controls."
+  }
+}

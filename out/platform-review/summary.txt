@@ -1,0 +1,46 @@
+Platform representation review
+================================
+
+[full_chain] spans=2730 regions=3 contours=3 polys=3
+  L0->LH reachable=false partial=true count=1 indices=[0]
+  L0->M reachable=false partial=true count=1 indices=[0]
+  LH->M reachable=false partial=true count=1 indices=[1]
+[full_no_ledge] spans=3072 regions=2 contours=2 polys=2
+  L0->LH reachable=false partial=true count=1 indices=[0]
+  L0->M reachable=true partial=false count=1 indices=[0]
+  LH->M reachable=false partial=true count=1 indices=[1]
+[full_no_clearance] spans=2730 regions=3 contours=3 polys=3
+  L0->LH reachable=false partial=true count=1 indices=[0]
+  L0->M reachable=false partial=true count=1 indices=[0]
+  LH->M reachable=false partial=true count=1 indices=[1]
+[full_no_safety] spans=3072 regions=2 contours=2 polys=2
+  L0->LH reachable=false partial=true count=1 indices=[0]
+  L0->M reachable=true partial=false count=1 indices=[0]
+  LH->M reachable=false partial=true count=1 indices=[1]
+[full_none] spans=3072 regions=2 contours=2 polys=2
+  L0->LH reachable=false partial=true count=1 indices=[0]
+  L0->M reachable=true partial=false count=1 indices=[0]
+  LH->M reachable=false partial=true count=1 indices=[1]
+[no_high_chain] spans=1830 regions=2 contours=2 polys=2
+  L0->M reachable=false partial=true count=1 indices=[0]
+[no_low_chain] spans=1830 regions=2 contours=2 polys=2
+  LH->M reachable=false partial=true count=1 indices=[0]
+
+Explicit layered grids + typed connectors
+  check direction_up_only_allows_upward                         true
+  check direction_down_only_blocks_upward                       true
+  check each_layer_uses_safety_chain                            true
+  check stacked_L0_LH_physical_headroom_ge_1_2                  true
+  check stacked_L0_LH_quantized_headroom_ge_1_2                 true
+  check agent_radius_zero_means_no_erosion_expansion            true
+  check control_no_high_L0_M_bidir                              true
+  check control_no_low_M_LH_bidir                               true
+  check direction_up_only_blocks_downward                       true
+  check mixed_direction_L0_to_M_allowed_M_to_L0_blocked         true
+  check all_connectors_within_climb_1_8                         true
+  check each_layer_has_no_automatic_cross_layer_connection      true
+  check all_final_polygons_at_most_6_vertices                   true
+  check all_source_triangles_horizontal_slope_0_le_45           true
+  check selected_bidir_all_required_pairs                       true
+  check direction_down_only_allows_downward                     true
+  check ordinary_walk_edges_remain_filtered_per_layer           true

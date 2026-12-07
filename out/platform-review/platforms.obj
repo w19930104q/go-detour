@@ -1,0 +1,23 @@
+# Platform review scene
+# Each square is split on (xmin,zmin)-(xmax,zmax).
+o L0
+v 0 0 0
+v 8 0 0
+v 8 0 8
+v 0 0 8
+o LH
+v 0 3.2 0
+v 8 3.2 0
+v 8 3.2 8
+v 0 3.2 8
+o M
+v 8 1.6 0
+v 16 1.6 0
+v 16 1.6 8
+v 8 1.6 8
+f 1 3 2
+f 1 4 3
+f 5 7 6
+f 5 8 7
+f 9 11 10
+f 9 12 11
